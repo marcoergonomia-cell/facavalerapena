@@ -96,6 +96,15 @@ Nome da chave não muda sem o Marco decidir (ex.: chave 3 é Entrega, não "Parc
   - Portão da casa sempre na FRENTE. Festa sem taça nem garrafa. O cônjuge nunca é a voz. Limite é combinado, nunca controle. Mesmo visual do Pilar 6.
   - Guardado para o "Faça Valer a Pena 2.0": alcançar outras casas (visita, porta aberta). Lava-pés saiu do app.
   - Código: `pilar8/index.html` (tela `dia36`), gerada por prototipo/previa-pilar8-app/ (pagina.py e gen.py) a partir de prototipo/previa-pilar8-novo/ (montar.py). Nunca editar aqui à mão.
+- **Correções e detalhes (30/12/2026, ok do Marco: "Pode publicar").** Vale sobre o que está acima.
+  - "Como foi o seu passo do último dia?": cada dia, do 2 ao 20, tem três respostas próprias do Mentor e o versículo daquele dia (volta.js). Os Dias 6 a 9, 11 a 14 e 16 a 19 terminam com uma frase própria e "Amanhã: …" (fim.js).
+  - Regra do Marco: depois de CADA toque, a tela vai sozinha até o que apareceu, com a fala do Mentor inteira à vista. Conferir em 360x584, 360x660 e 320x568.
+  - Dinâmicas dos Dias 8 e 10 abrem com texto curto (aprovado); a do Dia 6 fica como está.
+  - Pilar 5: "Olhe de novo a cena" no lugar de "Quase!". Em estudo, sem ok: mudar a participação nos Dias 22 e 24.
+  - O cartão "Palavra do Mentor · em breve" FICA: o Marco vai gravar.
+  - Cartão "Instalar o app" logo abaixo de "Que bom ter você aqui.", só até concluir o Dia 1; depois, só a linha no fim da tela. Código em prototipo/previa-instalar/, último passo do build.sh.
+  - Dia nunca aberto e sem internet: aviso com a cara do app (sw.js, feito pelo montar_site.py).
+  - Código em prototipo/previa-correcoes-30-12/ (fix3.py), depois do escuro.py e da casa do Dia 21.
 - Alertas: Ef 4.29 é do Pilar 4 · toque no P5 = carinho do dia a dia (sexualidade = P6) · Emaús (Lc 24) guardado para o Pilar 8.
 
 ## 8. Já recusado (não propor de novo)
@@ -106,7 +115,7 @@ Caligrafia/letra cursiva e assinatura · balão do Mentor verde-escuro, quadrado
 - Títulos e destaques em **terracota #A9573F**, com filete lateral. Dourado metálico só em frase grande; rótulos pequenos #E8AE4C.
 - **Fala do Mentor**: balão no desenho do ícone de mensagem, só contorno terracota grosso, fundo creme, letra preta, "Mentor" no topo; escreve e apaga por partes; toque acelera; Continuar nunca bloqueado. Versículo em tela própria.
 - Tela preta para frase forte de fecho (sem tela extra repetindo depois). Design sóbrio.
-- **Visual escuro opcional** (25/12/2026, aprovado pelo Marco): o app abre sempre no creme; o botão de lua e sol na tela inicial troca. No escuro, fundo marrom quente e **amarelo #E8AE4C no lugar da terracota** (títulos, destaques, balão do Mentor). Toda tela nova usa as variáveis de cor do app, sem cor fixa, e é conferida nos dois visuais. Código em prototipo/previa-escuro/escuro.py, sempre o último passo do build.sh.
+- **Visual escuro opcional** (25/12/2026, aprovado pelo Marco): o app abre sempre no creme; o botão de lua e sol na tela inicial troca. No escuro, fundo marrom quente e **amarelo #E8AE4C no lugar da terracota** (títulos, destaques, balão do Mentor). Toda tela nova usa as variáveis de cor do app, sem cor fixa, e é conferida nos dois visuais. Código em prototipo/previa-escuro/escuro.py, no fim do build.sh (depois dele vêm só a casa do Dia 21, as correções de 30/12 e o cartão de instalar).
 - Seta de voltar sempre leva a Minha jornada; o dia recomeça da 1ª tela.
 
 ## 10. Como trabalhamos (fluxo)

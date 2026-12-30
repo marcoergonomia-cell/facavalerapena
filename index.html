@@ -719,7 +719,18 @@ body.cor-tsuave .mvid{color:#F3EEE5}
 @keyframes mbpulsa{0%,100%{opacity:.35}50%{opacity:.9}}
 @media (prefers-reduced-motion:reduce){.mb.mbwait>.mbseta{animation:none;opacity:.8}}
 .mbfonte{opacity:0;transition:opacity .8s ease}.mbfonte.on{opacity:1}
-.dq{border-left:3px solid var(--tc);padding:4px 0 4px 14px;margin:14px 0 4px}.dq .q{font-family:var(--display);font-size:1.12rem;line-height:1.4;color:var(--tc);margin:0;text-wrap:balance}.dq .q span{color:var(--tc)!important;background:none!important;-webkit-text-fill-color:var(--tc)!important}.dq p:not(.q){color:var(--ink);opacity:.85;font-size:.98rem}#view h3.t:not(:has(+ .stack)):not(:has(+ div .opt)){color:var(--tc)!important}#view:has(.steps) h3.t:not(:has(+ .stack)):not(:has(+ div .opt)){font-size:1.3rem!important;line-height:1.3!important}section.word{background:transparent!important;color:var(--ink)!important;border-left:3px solid var(--tc);border-radius:0!important;padding:4px 0 4px 16px!important}section.word .k{color:var(--tc)!important;opacity:1!important}section.word .q{font-size:1.1rem!important;color:var(--ink)!important}section.word .hi,section.word .who,section.word summary,section.word p{color:var(--ink)!important}section.word button,section.word .btn{background:transparent!important;color:var(--deep-tx)!important;border:1.5px solid #1F4E4A!important}@media(max-height:700px){.c2ov{zoom:.92}}@media(max-height:645px){.c2ov{zoom:.86}}[hidden]{display:none!important}</style>
+.dq{border-left:3px solid var(--tc);padding:4px 0 4px 14px;margin:14px 0 4px}.dq .q{font-family:var(--display);font-size:1.12rem;line-height:1.4;color:var(--tc);margin:0;text-wrap:balance}.dq .q span{color:var(--tc)!important;background:none!important;-webkit-text-fill-color:var(--tc)!important}.dq p:not(.q){color:var(--ink);opacity:.85;font-size:.98rem}#view h3.t:not(:has(+ .stack)):not(:has(+ div .opt)){color:var(--tc)!important}#view:has(.steps) h3.t:not(:has(+ .stack)):not(:has(+ div .opt)){font-size:1.3rem!important;line-height:1.3!important}section.word{background:transparent!important;color:var(--ink)!important;border-left:3px solid var(--tc);border-radius:0!important;padding:4px 0 4px 16px!important}section.word .k{color:var(--tc)!important;opacity:1!important}section.word .q{font-size:1.1rem!important;color:var(--ink)!important}section.word .hi,section.word .who,section.word summary,section.word p{color:var(--ink)!important}section.word button,section.word .btn{background:transparent!important;color:var(--deep-tx)!important;border:1.5px solid #1F4E4A!important}@media(max-height:700px){.c2ov{zoom:.92}}@media(max-height:645px){.c2ov{zoom:.86}}[hidden]{display:none!important}.inst{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:12px 14px;margin:12px 0 18px}
+.inst .il{display:flex;gap:12px;align-items:center}
+.inst img{width:50px;height:50px;border-radius:12px;border:1px solid var(--line);flex:none}
+.inst b{display:block;line-height:1.3}
+.inst .small{margin-top:2px}
+.inst .row{display:flex;gap:8px;margin-top:10px}
+.inst .row .btn{flex:1;padding:10px 8px}
+.insp{display:flex;gap:12px;align-items:flex-start;line-height:1.45}
+.insp i{flex:none;width:38px;height:38px;border-radius:12px;background:var(--chip);color:var(--deep-tx);display:flex;align-items:center;justify-content:center}
+.insp .small{display:block;margin-top:2px}
+.inst-t{font-family:var(--display);font-size:1.3rem;line-height:1.25}
+</style>
 <style id="modo-app">
 .notes{display:none!important}
 .stage{display:flex!important;justify-content:center;max-width:none}
@@ -1193,7 +1204,7 @@ function concluido(){tela('<span class="f2fase">Dia 21 concluído</span>'
  +'<div class="f2bar" role="img" aria-label="Dia 21 de 40"><b></b></div><p class="small" style="margin:0 2px">Dia 21 de 40 · Pilar 5 · Escolha e amor</p>'
  +bt('Voltar para Minha jornada','j'));if(typeof virar==='function')virar()}
 function inicio(m){S={modo:m,i:0,resp:[],ord:Q.map(function(){return emb(K)})};
- tela(lb(m==='c'?'A vez do seu cônjuge':'Dia 21 · Escolha e amor')+tt('Qual é o seu jeito de amar?')
+ tela(lb(m==='c'?'A vez do seu cônjuge':'Dia 25 · Escolha e amor')+tt('Qual é o seu jeito de amar?')
  +'<div class="card" style="margin-top:10px"><p style="margin:0;line-height:1.55">'+(m==='c'?'Agora quem responde é o seu cônjuge. Responda pensando em você, no que faz você sentir amor.':'Segundo o conselheiro Gary Chapman, no livro <i>As 5 linguagens do amor</i>, cada pessoa percebe o amor de uma maneira. Algumas se sentem amadas quando ouvem palavras de carinho. Outras precisam de presença, ajuda, gestos de cuidado ou contato físico.')+'</p>'
  +'<p style="margin:12px 0 0;line-height:1.55">São seis perguntas rápidas. Não existe resposta certa ou errada. Escolha aquilo que mais representa você, não aquilo que parece mais bonito.</p></div>'
  +'<p class="small" style="margin:10px 2px 0;opacity:.8">O resultado fica guardado só neste celular.</p>'+bt('Começar','q'))}
@@ -1381,7 +1392,7 @@ function revelaLing(cfg){ /* cfg: {certa, ok, erro, prox, volta} */
    +'</p>'+(ok&&cfg.semNomeOk?'':'<p style="margin:10px 0 0;font-family:var(--display);font-size:1.15rem;color:#A9573F">Essa é a linguagem de hoje: '+nome+'.</p>')+'</div>';
   var K2=p5Conhecidas();if(K2.indexOf(cfg.certa)<0){K2.push(cfg.certa);try{localStorage.setItem('fvp-p5-conhecidas',JSON.stringify(K2))}catch(e){}}
   setTimeout(function(){var r=v.querySelector('#rvr');if(r&&r.scrollIntoView)r.scrollIntoView({behavior:'smooth',block:'center'})},80)});}
-function revela(){revelaLing({certa:'pal',prox:'pq',volta:'preta',perg:'Qual jeito de amar faltou nessa cena?',okL:'Isso mesmo!',erroL:'Quase!',semNomeOk:1,
+function revela(){revelaLing({certa:'pal',prox:'pq',volta:'preta',perg:'Qual jeito de amar faltou nessa cena?',okL:'Isso mesmo!',erroL:'Olhe de novo a cena',semNomeOk:1,
  ok:'Você identificou a linguagem do amor trabalhada nesta cena: Palavras de afirmação.',
  erro:'Observe novamente a cena. O que estava faltando não era um presente ou uma atitude, mas uma palavra que demonstrasse reconhecimento e carinho.'});}
 
@@ -1565,7 +1576,7 @@ function qz2(s,nx,pv){var c=CJ(),dm=P5DEMO[P5.d],ct=s[1],nm={};P5L.forEach(funct
  [].forEach.call(v.querySelectorAll('.opt'),function(o){o.addEventListener('click',function(){var g=o.dataset.g;[].forEach.call(v.querySelectorAll('.opt[data-g="'+g+'"]'),function(x){x.setAttribute('aria-pressed','false')});o.setAttribute('aria-pressed','true');R[g]=o.dataset.k;
   if(g==='a'){var q=v.querySelector('.qg[data-g="b"]');if(q&&q.scrollIntoView)setTimeout(function(){q.scrollIntoView({behavior:'smooth',block:'center'})},80)}
   if(R.a&&R.b){var ok=R.a===dm&&R.b===ct;
-   v.querySelector('#rvr').innerHTML='<div class="card" style="margin-top:14px;border-left:4px solid #A9573F!important"><p class="steplabel" style="margin:0 0 4px">'+(ok?'Isso mesmo!':'Quase!')+'</p><p style="margin:0;line-height:1.55;color:#1A1A1A!important">'+(ok?s[2]:s[3])+'</p><p style="margin:10px 0 0;font-family:var(--display);font-size:1.12rem;line-height:1.35;color:#A9573F!important">Você amou com '+nm[dm]+'. '+(c.euG==='ele'?'Ela':'Ele')+' precisava de '+nm[ct]+'.</p></div>';
+   v.querySelector('#rvr').innerHTML='<div class="card" style="margin-top:14px;border-left:4px solid #A9573F!important"><p class="steplabel" style="margin:0 0 4px">'+(ok?'Isso mesmo!':'Olhe de novo a cena')+'</p><p style="margin:0;line-height:1.55;color:#1A1A1A!important">'+(ok?s[2]:s[3].replace(/^Olhe de novo[^.]*\.\s*/,''))+'</p><p style="margin:10px 0 0;font-family:var(--display);font-size:1.12rem;line-height:1.35;color:#A9573F!important">Você amou com '+nm[dm]+'. '+(c.euG==='ele'?'Ela':'Ele')+' precisava de '+nm[ct]+'.</p></div>';
    var K2=p5Conhecidas();if(K2.indexOf(ct)<0){K2.push(ct);try{localStorage.setItem('fvp-p5-conhecidas',JSON.stringify(K2))}catch(e){}}
    b.disabled=false;b.style.opacity=1;setTimeout(function(){var r=v.querySelector('#rvr');if(r&&r.scrollIntoView)r.scrollIntoView({behavior:'smooth',block:'center'})},80)}})})}
 function idx(tp){var S=DX(P5.d).S;for(var i=0;i<S.length;i++)if(S[i][0]===tp)return i;return -1}
@@ -1870,7 +1881,7 @@ window.P5GO=function(n){P5.d=n;p5Prev(n);P5X('0')};
 cena=function(n){if(n===1){P5.d=21;return P5X('0')}};
 concluido=function(){P5X(String(idx('fim')))};
 /* D25: o resultado do teste segue para "a vez do cônjuge"; o resultado do cônjuge vai para "Vocês dois" e depois para a chave */
-var _res=res;res=function(r){_res(r);if(P5.d!==25)return;var b=document.querySelector('#view [data-jt="v"]');if(!b)return;
+var _res=res;res=function(r){if(P5.d===25&&!r.a)return tela(lb(S.modo==='c'?'O jeito do seu cônjuge':'Seu jeito de amar')+tt('Ainda não deu para ver')+'<div class="card" style="margin-top:10px"><p style="margin:0;line-height:1.55">Tudo bem. Muita gente nunca parou para pensar nisso.</p><p style="margin:12px 0 0;line-height:1.55">Nos próximos dias, repare: em que momento '+(S.modo==='c'?'você se sentiu amado(a)':'você sentiu amor')+'? Foi uma palavra, um tempo junto, uma ajuda, um presente ou um abraço?</p></div>'+bt('Continuar',vem(idx(MENTOR_AUDIO[5]?'au':'ch')))+bt('Fazer de novo','re',1));_res(r);if(P5.d!==25)return;var b=document.querySelector('#view [data-jt="v"]');if(!b)return;
  if(S.modo==='c'){b.dataset.jt='xj'}else b.dataset.jt=vem(idx('vz'))};
 var _jun=juntos;juntos=function(){_jun();if(P5.d!==25)return;var b=document.querySelector('#view [data-jt="fim"]');if(b){b.textContent='Continuar';b.dataset.jt=vem(idx(MENTOR_AUDIO[5]?'au':'ch'))/* 21/12: depois de "Vocês dois", o áudio do Mentor e então a chave */}[].forEach.call(document.querySelectorAll('#view p.small'),function(p){if(/Amanhã/.test(p.textContent))p.remove()})};
 function P5A(a){if(a==='xn'){P5.d++;p5Prev(P5.d);return P5X('0')}if(a==='xj')return juntos();P5X(a.slice(1))}
@@ -1882,7 +1893,7 @@ function acao(a){
  else if(a==='c')inicio('c');else if(a.charAt(0)==='x')P5A(a);else if(a==='in')cena(1);else if(a==='c1')cena(11);else if(a==='rv')revela();else if(a==='c1r')rev(1);else if(a==='c2')cena(2);else if(a==='c3')cena(3);else if(a==='c2r')rev(2);else if(a==='c4')percep();else if(a==='pq')pergunta();else if(a==='preta')preta();else if(a==='teste')inicio('eu');else if(a==='fim')concluido();
  else if(a==='re')inicio(S.modo==='c'?'c':'eu');
  else if(a==='rr'){try{localStorage.removeItem('fvp-jeito');localStorage.removeItem('fvp-jeito-c')}catch(z){}inicio('eu')}
- else if(a==='w'){var u=location.href.split('#')[0];window.open('https://wa.me/?text='+encodeURIComponent('Fiz um teste rápido: qual é o seu jeito de amar? Quero saber o seu. Abra o Dia 21 da jornada: '+u),'_blank')}
+ else if(a==='w'){var u=location.href.split('#')[0];window.open('https://wa.me/?text='+encodeURIComponent('Fiz um teste rápido: qual é o seu jeito de amar? Quero saber o seu. Ele fica no Dia 25 da jornada: '+u),'_blank')}
  else if(a==='j'){if(typeof go==='function')go('journey')}
 }
 return {card:card,abre:abre};
@@ -1966,7 +1977,7 @@ function casaSVG2D(n,anim,mini){
  g+=`<rect x="14" y="234" width="332" height="26" rx="3" fill="rgba(243,234,214,.22)"/>${mini?'':`<text x="180" y="251" text-anchor="middle" font-size="11" font-weight="700" fill="#F7F1E3" font-family="inherit">Alicerce: Cristo · 1Co 3.11</text>`}`;
  return `<svg viewBox="0 0 360 264" role="img" aria-label="Minha casa: ${n} de 40 dias">${g}</svg>`;
 }
-function casaFimHTML(n){const p=Math.floor((n-1)/5),fim=n%5===0&&n<40,t=p===0?'Hoje aprendemos que o nosso casamento nasceu no projeto de Deus. E é sobre esse fundamento que vamos construir.':p===1?'Hoje aprendemos que a aliança permanece: fidelidade é escolher o outro todos os dias, também quando fica difícil.':`Ao final, eu ${PIL[p].g}`;
+function casaFimHTML(n){const p=Math.floor((n-1)/5),fim=n%5===0&&n<40,t=p===0?'Hoje aprendemos que o nosso casamento nasceu no projeto de Deus. E é sobre esse fundamento que vamos construir.':p===1?'Hoje aprendemos que a aliança permanece: fidelidade é escolher o outro todos os dias, também quando fica difícil.':p===2?'Foram cinco dias de escolhas reais: o tempo, a hora H, o dinheiro, a atenção e o que deixar para trás.':p===3?'Foram cinco dias de conversa: o que falar, o que pedir, como dizer e a hora de fazer uma pausa.':`Ao final, eu ${PIL[p].g}`;
  return `<div class="diafim"><div class="dfk">Dia ${n} de 40</div><div class="dfb"><i style="width:${n*2.5}%"></i></div>${fim?`<h3>Pilar ${p+1} completo</h3><p>${t}</p><p>Próximo: Pilar ${p+2}, ${PIL[p+1].n}.</p>`:''}</div>`}
 function casaFimAntiga(){
  const n=casaCount();if(!n)return '';const p=Math.floor((n-1)/5),b=(n-1)%5;let h,t,sub;
@@ -2220,7 +2231,7 @@ const R={
     return `<div class="stack" style="margin-top:12px">${eb(ENC[ni],ni)}<details class="maisetp" ${etAberto()}><summary><span class="ab">Ver os ${ENC.length} estudos</span><span class="fe">Recolher os estudos</span></summary><div class="stack" style="margin-top:8px">${ENC.map((e,i)=>i===ni?'':eb(e,i)).join('')}<p class="small" style="margin:4px 0 0">Mais estudos em breve.</p></div></details></div>`})()}
    <div class="prox hojec"><button class="vid vidbtn" ${igo}><span class="vk">Seu estudo de hoje · Estudo ${ni+1} de 3</span><span class="vt">${it}</span><span class="vgo">Começar ›</span></button>
     <div class="info"><p class="lead">${ir}</p><button class="btn" style="width:100%" ${igo}>Abrir o estudo</button></div></div>
-   <div class="jlinks"><button data-go="favs">Guardados${favs().length?' ('+favs().length+')':''} ›</button><button data-go="copia">Cópia da minha jornada ›</button><button data-go="welcome">Sua jornada: Quem eu sou · Trocar ›</button></div>`;
+   <div class="jlinks"><button data-go="favs">Guardados${favs().length?' ('+favs().length+')':''} ›</button>${INST.linha()}<button data-go="copia">Cópia da minha jornada ›</button><button data-go="welcome">Sua jornada: Quem eu sou · Trocar ›</button></div>`;
    bindSaud();return;
   }
   const CU=curioMsg();
@@ -2231,7 +2242,7 @@ const R={
   const PT=PARTES[d]||[];
   const P1OK=[1,2,3,4,5].every(x=>F.includes(x)),D6OK=F.includes(6),D7OK=F.includes(7),D8OK=F.includes(8),D9OK=F.includes(9),D10OK=F.includes(10),D11OK=F.includes(11),D12OK=F.includes(12),D13OK=F.includes(13),D14OK=F.includes(14),D15OK=F.includes(15),D16OK=F.includes(16),D17OK=F.includes(17),D18OK=F.includes(18),D19OK=F.includes(19),D20OK=F.includes(20),D21OK=F.includes(21),D22OK=F.includes(22),D23OK=F.includes(23),D24OK=F.includes(24),D25OK=F.includes(25),D26OK=F.includes(26),D27OK=F.includes(27),D28OK=F.includes(28),D29OK=F.includes(29),D30OK=F.includes(30),D31OK=F.includes(31),D32OK=F.includes(32),D33OK=F.includes(33),D34OK=F.includes(34),D35OK=F.includes(35),D36OK=F.includes(36),D37OK=F.includes(37),D38OK=F.includes(38),D39OK=F.includes(39),D40OK=F.includes(40),PA=P1OK?(D10OK?(D15OK?(D20OK?(D25OK?(D30OK?(D35OK?(D40OK?8:7):6):5):4):3):2):1):0;
   const etp=([t,r],i)=>{const a=i*5+1,z=a+4,on=i<=7;return `<button class="etp ${on?'now':'locked'}" ${on?(i===7?'data-go="etapa8"':i===6?'data-go="etapa7"':i===5?'data-go="etapa6"':i===4?'data-go="etapa5"':i===3?'data-go="etapa4"':i===2?'data-go="etapa3"':i===1?'data-go="etapa2"':'data-go="etapa"'):'aria-disabled="true"'}><span class="eb">Pilar<b>${i+1}</b></span><span><span class="tt">${t}</span><br><span class="rf">Dias ${a} a ${z}<br>${r}</span></span><span class="small">${on?(i===7?(D40OK?'✓ Pilar concluído ›':D39OK?'Dia 40 liberado ›':D38OK?'Dia 39 liberado ›':D37OK?'Dia 38 liberado ›':D36OK?'Dia 37 liberado ›':D35OK?'Dia 36 liberado ›':'Depois do Pilar 7 ›'):i===6?(D35OK?'✓ Pilar concluído ›':D34OK?'Dia 35 liberado ›':D33OK?'Dia 34 liberado ›':D32OK?'Dia 33 liberado ›':D31OK?'Dia 32 liberado ›':D30OK?'Dia 31 liberado ›':'Depois do Pilar 6 ›'):i===5?(D30OK?'✓ Pilar concluído ›':D29OK?'Dia 30 liberado ›':D28OK?'Dia 29 liberado ›':D27OK?'Dia 28 liberado ›':D26OK?'Dia 27 liberado ›':D25OK?'Dia 26 liberado ›':'Depois do Pilar 5 ›'):i===4?(D25OK?'✓ Pilar concluído ›':D24OK?'Dia 25 liberado ›':D23OK?'Dia 24 liberado ›':D22OK?'Dia 23 liberado ›':D21OK?'Dia 22 liberado ›':D20OK?'Dia 21 liberado ›':'Depois do Pilar 4 ›'):i===3?(D20OK?'✓ Pilar concluído ›':D19OK?'Dia 20 liberado ›':D18OK?'Dia 19 liberado ›':D17OK?'Dia 18 liberado ›':D16OK?'Dia 17 liberado ›':D15OK?'Dia 16 liberado ›':'Depois do Pilar 3 ›'):i===2?(D15OK?'✓ Pilar concluído ›':D14OK?'Dia 15 liberado ›':D13OK?'Dia 14 liberado ›':D12OK?'Dia 13 liberado ›':D11OK?'Dia 12 liberado ›':D10OK?'Dia 11 liberado ›':'Depois do Pilar 2 ›'):i===1?(D10OK?'✓ Pilar concluído ›':D9OK?'Dia 10 liberado ›':D8OK?'Dia 9 liberado ›':D7OK?'Dia 8 liberado ›':D6OK?'Dia 7 liberado ›':P1OK?'Dia 6 liberado ›':'Depois do Pilar 1 ›'):(P1OK?'✓ Concluído ›':'Em andamento ›')):'Em breve'}</span></button>`};
-  view.innerHTML=`${ritmoTopo().replace('class="ritmo topo ',hojeGo(d,open)+' role="button" aria-label="Abrir o dia de hoje" class="ritmo topo semana ')}${saudHTML(1)}${atalhosHTML()}
+  view.innerHTML=`${ritmoTopo().replace('class="ritmo topo ',hojeGo(d,open)+' role="button" aria-label="Abrir o dia de hoje" class="ritmo topo semana ')}${saudHTML(1)}${INST.card()}${atalhosHTML()}
   <h3 class="t jt">Minha jornada</h3>
   <div class="mod"><button class="modgo" ${hojeGo(d,open)}><div class="k">Trilha do casamento</div><h4>40 dias de jornada a dois</h4><div class="small" style="color:inherit;opacity:.85;margin:-4px 0 8px">Comece por você.</div><div class="prog"><b style="width:${d/40*100}%"></b></div><div class="small" style="color:inherit;opacity:.85;margin-top:6px">${P1OK&&D40OK?'40 de 40 dias · Jornada concluída':`Dia ${d} de 40 · Pilar ${Math.ceil(d/5)} de 8`}</div></button>${P1OK&&D40OK?`<button class="hojego" ${abreDia(40)}><span class="hk">Os 40 dias terminam. A missão continua.</span><span class="ht">Uma missão lhe foi confiada</span><span class="hc">Rever o Dia 40 ›</span></button>`:`<button class="hojego" ${hojeGo(d,open)}><span class="hk">${HKIND[d]||'Hoje'} · Dia ${d}</span><span class="ht">${DN[d].split(' · ')[1]||DN[d]}</span><span class="hc">Começar ›</span></button>`}${vidCard('cas-e1','Pilar 1 · Origem','Pilar 1 · Origem',3)}</div>${CH1.espera()}${casaMiniHTML()}
   <div class="stack" style="margin-top:12px">${PA>0?`<details class="maisetp"><summary><span class="ab">Pilares concluídos (${PA})</span><span class="fe">Recolher os concluídos</span></summary><div class="stack" style="margin-top:8px">${ETS.slice(0,PA).map((e,i)=>etp(e,i)).join('')}</div></details>`:''}${PA<8?etp(ETS[PA],PA):''}
@@ -2239,7 +2250,7 @@ const R={
   <div class="prox hojec2">${passoHTML(passoHoje(d))}</div>
   <div class="jlinks">
    <button data-lemb="1">${lembLinha()}</button>
-   <button data-go="copia">Cópia da minha jornada ›</button>
+   ${INST.linha()}<button data-go="copia">Cópia da minha jornada ›</button>
    <button data-go="welcome">Sua jornada: Casamento · Trocar ›</button>
   </div>`;
   bindSaud();
@@ -2308,7 +2319,7 @@ const R={
  },
  dia36(){
   var n=window.__P8D||36;window.__P8D=0;var p=document.createElement('div');p.style.cssText='position:fixed;visibility:hidden;padding-bottom:env(safe-area-inset-bottom,0px)';document.body.appendChild(p);var sab=parseFloat(getComputedStyle(p).paddingBottom)||0;p.remove();
-  view.innerHTML='<iframe class="p6f" title="Dia '+n+'" allow="microphone; autoplay" src="pilar8/index.html?v=02008780&d='+n+'&sab='+sab+'"></iframe>';
+  view.innerHTML='<iframe class="p6f" title="Dia '+n+'" allow="microphone; autoplay" src="pilar8/index.html?v=eddadc4a&d='+n+'&sab='+sab+'"></iframe>';
  },
  dia31(){
   var n=window.__P7D||31;window.__P7D=0;var p=document.createElement('div');p.style.cssText='position:fixed;visibility:hidden;padding-bottom:env(safe-area-inset-bottom,0px)';document.body.appendChild(p);var sab=parseFloat(getComputedStyle(p).paddingBottom)||0;p.remove();
@@ -2523,7 +2534,7 @@ const ENCS=[
  ]}
 ];
 let STEPS=[];
-const FIM_AMANHA=['Amanhã: deixar, para formar uma nova família.','Amanhã: unir.','Amanhã: como Jesus fez.','Amanhã: uma só carne.',''];
+const FIM_AMANHA=['Amanhã: deixar, para formar uma nova família.','Amanhã: unir.','Amanhã: como Jesus fez.','Amanhã: uma só carne.','','Amanhã: meu sim foi diante de Deus.','Amanhã: as pequenas coisas.','Amanhã: como Jesus tratava os seus.','Amanhã: quando fica difícil.','','Amanhã: o que vem antes.','Amanhã: decidir e dividir juntos.','Amanhã: o amor toma a iniciativa.','Amanhã: abrir mão juntos.','','Amanhã: o que eu não digo.','Amanhã: como eu digo o que penso.','Amanhã: como Jesus fez, com verdade e graça.','Amanhã: como enfrentar as diferenças.',''];
 const diaryBox=(k,ph,label,op)=>`<details class="ctx" style="margin-top:12px" ${op||dget(k)?'open':''}><summary style="font-weight:700;cursor:pointer">${label||'Escrever no meu diário'}</summary><textarea class="diaryTxt" data-k="${k}" rows="5" aria-label="Meu diário" placeholder="${ph||'Escreva o que vier. Ninguém mais vai ler.'}" style="width:100%;margin-top:10px;padding:12px;border:1px solid var(--line);border-radius:12px;font:inherit;font-size:1rem;line-height:1.5;background:var(--paper);color:inherit;resize:vertical;box-sizing:border-box">${esc(dget(k))}</textarea><p class="small" style="margin-top:6px">Fica salvo só neste celular.</p></details>`;
 const bindDiary=()=>view.querySelectorAll('.diaryTxt').forEach(t=>t.oninput=e=>{dset(t.dataset.k,e.target.value);dset(t.dataset.k+'-data',new Date().toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'}))});
 function renderStep(){
@@ -2532,7 +2543,7 @@ function renderStep(){
   const E=cas?CAS[i]:ENCS[i], N=E.screens.length+(E.noEnd?0:1), s=state.step; STEPS=Array(N);
   const name=cas?'Pilar '+(Math.floor(i/5)+1)+' de 8 · Dia '+(i+1):'Estudo '+(i+1), dk=cas?'c1d'+(i+1):i;
   if(cas&&s===0&&voltaPendente(i)){voltaRender(i,name,E);return}
-  if(s>=N){if(cas)markDone(i+1);else{ritmoMark();const IF=idFeitos();if(!IF.includes(i)){IF.push(i);lss('fvp-id-feitos',JSON.stringify(IF))}}view.innerHTML=(cas?casaFimHTML(i+1):'')+`<div style="padding-top:${cas?20:56}px;text-align:center">${cas?'':`<svg width="64" height="24" viewBox="0 0 64 24" aria-hidden="true" style="display:block;margin:0 auto 22px"><path d="M2 18c10 0 12-12 30-12s20 12 30 12" fill="none" stroke="var(--dawn)" stroke-width="1.6" stroke-linecap="round"/></svg>`}${cas?'':`<div class="steplabel" style="color:var(--soft)">${name} · concluído</div>`}${cas&&['Escolham um momento para estar juntos, sem pressa. Estar lado a lado já é um presente.','Nem tudo precisa ser resolvido hoje. Mas algumas conversas não podem continuar sendo adiadas. Escolham por onde começar.','Não deixem que a rotina apague a história que vocês construíram. Compartilhem uma lembrança e reconheçam o caminho percorrido.','Em Caná, os servos fizeram sua parte depois de ouvir Jesus. Fé também é confiar e dar o próximo passo.','Os frutos não aparecem por acaso. Cuidem hoje daquilo que desejam ver florescer no casamento.'][i]?`<p style="font-family:var(--display);font-size:1.22rem;line-height:1.45;max-width:32ch;margin:10px auto 0">${['Escolham um momento para estar juntos, sem pressa. Estar lado a lado já é um presente.','Nem tudo precisa ser resolvido hoje. Mas algumas conversas não podem continuar sendo adiadas. Escolham por onde começar.','Não deixem que a rotina apague a história que vocês construíram. Compartilhem uma lembrança e reconheçam o caminho percorrido.','Em Caná, os servos fizeram sua parte depois de ouvir Jesus. Fé também é confiar e dar o próximo passo.','Os frutos não aparecem por acaso. Cuidem hoje daquilo que desejam ver florescer no casamento.'][i]}</p>`:cas?'':`<h3 class="t" style="margin-top:10px">Por hoje, é só isso.</h3>`}<p class="sub" style="max-width:30ch;margin:8px auto 28px">${cas?(FIM_AMANHA[i]||''):'Leve a pergunta com você. Amanhã tem mais um passo.'}</p>${cas?lembCard():''}<div class="stack">${cas&&CAS[i+1]?`<button class="btn" ${abreDia(i+2)}>Ver o Dia ${i+2}</button>`:''}<button class="btn ${cas?'ghost':''}" data-go="${cas?'etapa':'journey'}">Ver minha jornada</button></div></div>`;return;}
+  if(s>=N){if(cas)markDone(i+1);else{ritmoMark();const IF=idFeitos();if(!IF.includes(i)){IF.push(i);lss('fvp-id-feitos',JSON.stringify(IF))}}view.innerHTML=(cas?casaFimHTML(i+1):'')+`<div style="padding-top:${cas?20:56}px;text-align:center">${cas?'':`<svg width="64" height="24" viewBox="0 0 64 24" aria-hidden="true" style="display:block;margin:0 auto 22px"><path d="M2 18c10 0 12-12 30-12s20 12 30 12" fill="none" stroke="var(--dawn)" stroke-width="1.6" stroke-linecap="round"/></svg>`}${cas?'':`<div class="steplabel" style="color:var(--soft)">${name} · concluído</div>`}${cas&&FIM_FALA[i+1]?`<p style="font-family:var(--display);font-size:1.22rem;line-height:1.45;max-width:30ch;margin:14px auto 0">${FIM_FALA[i+1]}</p>`:cas&&['Escolham um momento para estar juntos, sem pressa. Estar lado a lado já é um presente.','Nem tudo precisa ser resolvido hoje. Mas algumas conversas não podem continuar sendo adiadas. Escolham por onde começar.','Não deixem que a rotina apague a história que vocês construíram. Compartilhem uma lembrança e reconheçam o caminho percorrido.','Em Caná, os servos fizeram sua parte depois de ouvir Jesus. Fé também é confiar e dar o próximo passo.','Os frutos não aparecem por acaso. Cuidem hoje daquilo que desejam ver florescer no casamento.'][i]?`<p style="font-family:var(--display);font-size:1.22rem;line-height:1.45;max-width:32ch;margin:10px auto 0">${['Escolham um momento para estar juntos, sem pressa. Estar lado a lado já é um presente.','Nem tudo precisa ser resolvido hoje. Mas algumas conversas não podem continuar sendo adiadas. Escolham por onde começar.','Não deixem que a rotina apague a história que vocês construíram. Compartilhem uma lembrança e reconheçam o caminho percorrido.','Em Caná, os servos fizeram sua parte depois de ouvir Jesus. Fé também é confiar e dar o próximo passo.','Os frutos não aparecem por acaso. Cuidem hoje daquilo que desejam ver florescer no casamento.'][i]}</p>`:cas?'':`<h3 class="t" style="margin-top:10px">Por hoje, é só isso.</h3>`}<p class="sub" style="max-width:30ch;margin:8px auto 28px">${cas?(FIM_AMANHA[i]||''):'Leve a pergunta com você. Amanhã tem mais um passo.'}</p>${cas?lembCard():''}<div class="stack">${cas&&i<39?`<button class="btn" ${abreDia(i+2)}>Ver o Dia ${i+2}</button>`:''}<button class="btn ${cas?'ghost':''}" data-go="${cas?'etapa':'journey'}">Ver minha jornada</button></div></div>`;return;}
   const head=`<div class="small" style="margin-top:4px">${name} · ${E.title}</div><div class="steps" data-estudo="1" style="grid-template-columns:repeat(${N},1fr)">${Array.from({length:N},(_,k)=>`<i class="${k<=s?'on':''}"${k<s?` data-volta="${k}" style="cursor:pointer"`:''}></i>`).join('')}</div>`;
   let body, next='Continuar';
   if(s<E.screens.length) body=E.screens[s]();
@@ -3582,7 +3593,7 @@ return {abre:abre,qm:qm,sem:sem,screen:screen,pick:pick,nx:nx,redo:redo,fim:fim,
   var red=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
   L.forEach(function(el,i){el.setAttribute('data-fl','1');
    if(red||root.classList.contains('flall')){el.classList.add('flon');return}
-   setTimeout(function(){if(!document.contains(el))return;if(el.classList.contains('pens')&&!red&&window.PENS_B){voa(el);return}el.classList.add('flon');try{el.scrollIntoView({behavior:'smooth',block:'nearest'})}catch(z){}if(el.classList.contains('pens'))setTimeout(function(){el.classList.add('pfade')},7000)},300+i*GAP)})}
+   setTimeout(function(){if(!document.contains(el))return;if(el.classList.contains('pens')&&!red&&window.PENS_B){voa(el);return}el.classList.add('flon');try{el.scrollIntoView({behavior:'smooth',block:'nearest'})}catch(z){}if(el.classList.contains('pens'))(function ve(){if(!el.isConnected)return;var r=el.getBoundingClientRect();if(r.top<innerHeight-150&&r.bottom>90)setTimeout(function(){el.classList.add('pfade')},7000);else setTimeout(ve,400)})()},300+i*GAP)})}
  /* o pensamento surge flutuando no meio da tela e depois é "jogado para baixo" até o seu lugar (Marco 09/12) */
  function voa(el){var v=document.getElementById('view');if(!v)return;el.style.visibility='hidden';el.classList.add('flon');
   var vr=v.getBoundingClientRect(),r=el.getBoundingClientRect(),c=el.cloneNode(true);c.classList.remove('fl','flon');c.removeAttribute('onclick');c.removeAttribute('data-fl');
@@ -3720,7 +3731,7 @@ function redo(){S={c:[null,null,null,null,null],i:0,done:false};PREV=null;sv();O
 function screen(){S=ld();PREV=null;ORD=Q.map(function(c){return shuf(c.o.length)});if(!S.done)S.i=Math.min(S.i||0,4);
  return '<div class="dyn">'+lab8('Aliança · dinâmica')
  +'<h3 class="t" style="font-size:1.5rem;line-height:1.25;margin-top:8px">O cofre da confiança</h3>'
- +'<div id="d8i"'+(S.done||S.i>0?' hidden':'')+'><p style="font-size:1.02rem;line-height:1.5;margin:4px 0 4px">Quatro perguntas sobre caráter e confiança: a minha palavra, as minhas escolhas, a minha integridade e a minha constância. Todo casamento já tem alguma confiança guardada. Cada resposta coloca uma moeda no cofre ou tira uma de lá. Não é para saber quem é o melhor marido ou a melhor esposa: é para ver onde a confiança está sendo construída e onde precisa de cuidado. Responda pelo que você costuma fazer, não pelo que gostaria de fazer.</p></div>'
+ +'<div id="d8i"'+(S.done||S.i>0?' hidden':'')+'><p style="font-size:1.02rem;line-height:1.5;margin:4px 0 4px">Todo casamento já tem alguma confiança guardada. Cada resposta coloca ou tira uma moeda do cofre. Responda pelo que você costuma fazer, não pelo que gostaria.</p></div>'
  +'<div id="d8b">'+(S.done?doneHTML():qHTML())+'</div>'+(S.done?'':'<i data-r="d8" hidden></i>')+'</div>'}
 
 /* ---------- tela 4: retrato ---------- */
@@ -3976,7 +3987,7 @@ function redo(){S={c:[null,null,null,null,null],i:0,done:false};PREVG=null;sv();
 function screen(){S=ld();PREVG=null;ORD=Q.map(function(c){return shuf(c.o.length)});if(!S.done)S.i=Math.min(S.i||0,4);
  return '<div class="dyn">'+lab10('Aliança · dinâmica')
  +'<h3 class="t" style="font-size:1.5rem;line-height:1.25;margin-top:8px">Quando chove, onde eu fico?</h3>'
- +'<div id="d10i"'+(S.done||S.i>0?' hidden':'')+'><p style="font-size:1.02rem;line-height:1.5;margin:4px 0 4px">Quatro situações em que a chuva costuma separar o casal, e uma pergunta sobre como você está. Cada resposta aproxima ou afasta os dois na cena. Não é nota: é para ver onde vocês já ficam juntos e onde a chuva ainda afasta. Responda pelo que você costuma fazer, não pelo que gostaria de fazer.</p></div>'
+ +'<div id="d10i"'+(S.done||S.i>0?' hidden':'')+'><p style="font-size:1.02rem;line-height:1.5;margin:4px 0 4px">Cada resposta aproxima ou afasta os dois na chuva. Não é nota. Responda pelo que você costuma fazer, não pelo que gostaria.</p></div>'
  +'<div id="d10b">'+(S.done?doneHTML():qHTML())+'</div>'+(S.done?'':'<i data-r="d10" hidden></i>')+'</div>'}
 
 /* ---------- tela 5: retrato ---------- */
@@ -4401,18 +4412,18 @@ function semana(){S=ld();PREVN=null;ORD=Q.map(function(c){return c.o.map(functio
 function qHTML(){var k=S.i,c=Q[k];
  return '<div class="steplabel" style="color:var(--soft)">Pergunta '+VIS[k]+' de 4 · '+e(c.lb)+'</div>'+dots(VIS[k]-1)+cena(dias(),ladrao(),false,ocup())
  +'<h3 class="t" style="font-size:1.26rem;line-height:1.32;margin-top:8px">'+e(T(c.q))+'</h3><div class="stack" style="gap:8px;margin-top:10px'+(c.num?';display:grid;grid-template-columns:repeat(4,minmax(0,1fr))':'')+'">'
- +(c.num?[0,1,2,3,4,5,6,7]:ORD[k]).map(function(j){return '<button class="opt dyo'+(S.c[k]===j?' dysel':'')+'" type="button" data-j="'+j+'" onclick="D11.pick(this)" style="'+(c.num?'text-align:center;padding:12px 2px;font-size:.88rem':'text-align:left')+'"><b>'+e(T(c.o[j][0]))+'</b></button>'}).join('')
+ +(c.num?[0,1,2,3,4,5,6,7]:ORD[k]).map(function(j){return '<button class="opt dyo'+(S.c[k]===j?' dysel':'')+'" type="button" data-j="'+j+'" onclick="D11.pick(this)" style="'+(c.num?'text-align:center;padding:12px 0;font-size:.82rem':'text-align:left')+'"><b>'+e(T(c.o[j][0]))+'</b></button>'}).join('')
  +'</div><div class="d11r"></div>'}
 function fala(k,j){var c=Q[k],o=c.o[j];if(!c.num)return o[2];var v=o[1];if(k===1)return v===0?'Tudo bem. Hoje é dia de enxergar, não de se culpar.':v<=2?'Esses momentos contam. Vamos colocá-los na semana.':v<=4?'Isso já é boa parte da semana com vocês dois. Que bom.':'Quase a semana inteira. Isso é guardar tesouro.';return v===0?'Então ele ocupa pouco espaço. Que bom.':v<=2?'Pouco, mas vale ficar de olho.':v<=4?'Já é boa parte da semana. Vale olhar com carinho.':'Quase a semana inteira. Sem culpa: hoje é dia de enxergar.'}
 var VIS={0:1,2:2,4:3,5:4};
 function precisaNum(k){return (k===0&&ef(0)!=='nenhum'&&ef(0)!=='nl')||k===2}
 function nxBtn(k){return '<button class="btn" type="button" onclick="D11.nx()" style="width:100%;margin-top:14px">'+(k<5?'Próxima pergunta':'Ver a nossa semana')+'</button>'}
 function numHTML(k){var c=Q[k+1],v=S.c[k+1];return '<div class="d11q"><h3 class="t" style="font-size:1.12rem;line-height:1.32;margin-top:16px">'+e(c.q)+'</h3><div style="gap:8px;margin-top:10px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))">'
- +[0,1,2,3,4,5,6,7].map(function(j){return '<button class="opt dyo'+(v===j?' dysel':'')+'" type="button" data-j="'+j+'" onclick="D11.pn(this)" style="text-align:center;padding:12px 2px;font-size:.88rem"><b>'+e(c.o[j][0])+'</b></button>'}).join('')+'</div></div><div class="d11n">'+(v!=null?nxBtn(k):'')+'</div>'}
+ +[0,1,2,3,4,5,6,7].map(function(j){return '<button class="opt dyo'+(v===j?' dysel':'')+'" type="button" data-j="'+j+'" onclick="D11.pn(this)" style="text-align:center;padding:12px 0;font-size:.82rem"><b>'+e(c.o[j][0])+'</b></button>'}).join('')+'</div></div><div class="d11n">'+(v!=null?nxBtn(k):'')+'</div>'}
 function pick(b){var k=S.i,j=+b.dataset.j;sel(b);if(S.c[k]!==j&&Q[k+1]&&Q[k+1].num)S.c[k+1]=null;S.c[k]=j;sv();var w=W();
  var sc=w.querySelector('.d11sc');if(sc)sc.outerHTML=cena(dias(),ladrao(),false,ocup());
  w.querySelector('.d11r').innerHTML=mentor(fala(k,j))+(precisaNum(k)?numHTML(k):nxBtn(k));
- var nq=w.querySelector('.d11q');if(nq)setTimeout(function(){nq.scrollIntoView({behavior:'smooth',block:'center'})},120);else if(window.fvpVer)fvpVer(w.querySelector('.d11sc'),w.querySelector('.d11r'))}
+ var nq=w.querySelector('.d11q');if(nq)setTimeout(function(){var r=w.querySelector('.d11r');r.style.scrollMarginTop='8px';r.scrollIntoView({behavior:'smooth',block:'start'})},120);else if(window.fvpVer)fvpVer(w.querySelector('.d11sc'),w.querySelector('.d11r'))}
 function pn(b){var k=S.i,v=+b.dataset.j;sel(b);S.c[k+1]=v;sv();var w=W();
  var sc=w.querySelector('.d11sc');if(sc)sc.outerHTML=cena(dias(),ladrao(),false,ocup());
  w.querySelector('.d11n').innerHTML=nxBtn(k);if(window.fvpVer)fvpVer(w.querySelector('.d11sc'),w.querySelector('.d11n'))}
@@ -5655,10 +5666,41 @@ $('#langTop').onclick=()=>{closeOverlays();
 };
 
 /* Retomar o passo (02/12): ao abrir o dia seguinte, pergunta como foi o gesto do dia anterior */
-const VOLTA_O=[
- ['Consegui fazer','Isso é alicerce. Um gesto feito vale mais do que dez planejados. Guarde isso: hoje tem um passo novo.','“E não nos cansemos de fazer o bem, pois no tempo próprio colheremos, se não desanimarmos.”','Gálatas 6.9 (NVI)','Paulo escreve às igrejas da Galácia, no século I, para pessoas que faziam o bem e não viam resultado. A imagem é do campo: quem planta não colhe no mesmo dia. Não é promessa de resultado rápido. É um convite a não desistir.'],
- ['Fiz uma parte','Começar já conta. O que ficou faltando pode entrar no seu dia hoje, junto com o passo novo.','“Quem é fiel no pouco, também é fiel no muito.”','Lucas 16.10 (NVI)','Jesus fala aos discípulos, com fariseus ouvindo, logo depois da parábola do administrador. O ponto é que o caráter se forma nas coisas pequenas, aquelas que ninguém vê.'],
- ['Ainda não consegui','Sem culpa. O gesto continua de pé. Se fizer sentido, faça hoje, antes ou depois do passo novo.','“Graças ao grande amor do Senhor é que não somos consumidos, pois as suas misericórdias são inesgotáveis. Renovam-se cada manhã; grande é a tua fidelidade!”','Lamentações 3.22-23 (NVI)','O livro chora a destruição de Jerusalém pela Babilônia, em 586 a.C. No meio da ruína, o autor lembra que a fidelidade de Deus se renova a cada manhã. O texto não diz que a dor some. Diz que dá para recomeçar.']];
+const VOLTA_O=[['Consegui fazer'],['Fiz uma parte'],['Ainda não consegui']];
+/* 30/12: a resposta do Mentor ao passo anterior é própria de cada dia. VOLTA_D[dia do passo] = [versículo daquele dia, referência, [consegui, uma parte, ainda não]] */
+const VOLTA_D={
+1:['“É melhor ter companhia do que estar sozinho, porque maior é a recompensa do trabalho de duas pessoas.”','Eclesiastes 4.9',['Que bom que isso saiu do papel. Antes que a semana encha, já combinem o próximo encontro.','Se a conversa começou ou a data já foi escolhida, o encontro já tem lugar. Agora é proteger esse dia na agenda.','Acontece. A semana engole a gente. E não precisa ser um jantar: dez minutos de café, com a televisão desligada, já são um encontro.']],
+2:['“Por essa razão, o homem deixará pai e mãe e se unirá à sua mulher, e eles se tornarão uma só carne.”','Gênesis 2.24',['Essa conversa não é simples, e você teve coragem de começar. Honrar a família de onde você veio e cuidar da casa de vocês cabem juntos.','Assunto de família raramente se resolve numa conversa só. A caixa já foi aberta. Dá para continuar outro dia, com calma.','Eu entendo. Mexer com família traz o receio de magoar alguém. Comece menor: pergunte o que o outro pensa e só escute.']],
+3:['“Porque ninguém pode colocar outro alicerce além do que já está posto, que é Jesus Cristo.”','1 Coríntios 3.11',['Muita gente passa anos sem ouvir isso de quem ama. Você disse. É mais um tijolo na parede de vocês.','Às vezes a gente escreve e trava na hora de entregar. Sem pressa. A mensagem continua com você, e pode ser entregue em partes.','Dizer o que sente não sai fácil para todo mundo. Se falar for difícil, mostre uma foto antiga e diga só: “Eu gosto de lembrar disso.”']],
+4:['“Quando o vinho acabou, a mãe de Jesus lhe disse: ‘Eles não têm mais vinho’.”','João 2.3',['Você fez como Maria em Caná: contou o que faltava, sem esconder e sem culpar ninguém. Continue contando.','Oração não precisa sair pronta. A de Maria foi uma frase curta. Uma frase sua também basta.','Se faltaram palavras, diga só o nome do que está faltando. E, se orar ainda é estranho para você, comece contando isso a quem você ama.']],
+5:['“Eu sou a videira; vocês são os ramos. Se alguém permanecer em mim e eu nele, esse dará muito fruto.”','João 15.5',['Repare: isso é dos dois, e não de um com a ajuda do outro. Esse é o tipo de fruto que vale a pena continuar cuidando.','Quem planta não mede a árvore no primeiro dia. O projeto começou, e é isso que eu quero que você enxergue.','Talvez o projeto tenha ficado grande demais para a semana. Diminua: uma gaveta, uma receita, um vaso de planta. Só precisa ser de vocês.']],
+6:['“Nós amamos porque ele nos amou primeiro.”','1 João 4.19',['Fazer sem anotar na conta é diferente. Foi isso que você praticou, e é nessas horas que a aliança aparece.','No meio do caminho, a conta do “eu fiz, você não fez” tenta voltar. Você percebeu. Quem percebe já pode escolher de outro jeito.','No cansaço, qualquer passo pesa mais. Se foi isso, troque o passo de hoje por uma frase: “Estou no limite, preciso de ajuda.”']],
+7:['“Ele mesmo levou em seu corpo os nossos pecados sobre o madeiro…”','1 Pedro 2.24',['Assumir pesa na hora, mas tira um peso da conversa. Quando um para de se defender, o outro também pode baixar a guarda.','Talvez tenha saído um “foi, mas…”. Quase todo mundo conhece esse “mas”. Na próxima vez, pare a frase antes dele.','Desde o jardim, a gente aprende a explicar antes de assumir. Escolha uma coisa pequena, que seja só sua, e diga sem justificar.']],
+8:['“Quem é fiel no pouco, também é fiel no muito.”','Lucas 16.10',['Ninguém aplaude uma coisa pequena bem cuidada. Mas foi mais uma moeda no cofre da confiança.','O que ficou pela metade ainda tem conserto. Avise: “Eu não esqueci, termino até amanhã.” Avisar também é ser fiel.','Pode ter sido só esquecimento. Se der, faça agora, antes de abrir o dia de hoje. É pequeno justamente para caber em cinco minutos.']],
+9:['“…tendo amado os seus que estavam no mundo, amou-os até o fim.”','João 13.1',['Você levou para dentro de casa um jeito de Jesus tratar as pessoas. Repita amanhã, mesmo que ninguém comente.','Pedro andou anos com Jesus e ainda se precipitava. Atitude se aprende repetindo, e hoje você tem outra chance.','No papel é bonito. No fim do dia, com todo mundo cansado, é outra história. Escolha uma atitude só, para um momento só.']],
+10:['“Aonde fores irei, onde ficares ficarei!”','Rute 1.16',['São poucas palavras, mas em dia difícil elas avisam: “Você não está enfrentando isso sem mim.”','Nem sempre a frase sai inteira. Sentar perto, em silêncio, já diz uma parte. A outra você diz quando conseguir.','Falar “estamos juntos” é difícil quando a gente se sente só. Se é assim que você está, conte isso a alguém de confiança. Você não precisa segurar tudo sem ajuda.']],
+11:['“Pois onde estiver o seu tesouro, aí também estará o seu coração.”','Mateus 6.21',['Esse tempo saiu de algum lugar, e isso foi uma escolha. Guardem o mesmo dia e a mesma hora na semana que vem.','Tempo interrompido ainda foi tempo de vocês. Na próxima, deixem os celulares em outro cômodo e vejam a diferença.','Se nem meia hora coube, não se culpe, mas repare nisso. Marque agora, com dia e horário, como você marca um médico.']],
+12:['“Durante um ano estará livre para ficar em casa e fazer feliz a mulher com quem se casou.”','Deuteronômio 24.5',['Na hora H, ninguém avisa que chegou a hora. Você escolheu no meio da correria, e é ali que o outro percebe quem vem antes.','Lembrou um pouco depois? Ainda dá para voltar e dizer: “Eu devia ter parado para ouvir você. Me conta de novo?”','A hora H passa rápido, e quase sempre a gente só percebe depois. Fique de olho na próxima: ela costuma chegar no meio de uma conversa.']],
+13:['“Duas pessoas andarão juntas se não estiverem de acordo?”','Amós 3.3',['A conta pode até ser a mesma. A diferença é que agora tem dois olhando para ela, do mesmo lado da mesa.','Uma conta aberta já quebra o silêncio. Não tente resolver o mês inteiro. Na próxima, olhem só mais uma.','Dinheiro mexe com medo e com vergonha. Se for difícil começar pelos números, comece por esta pergunta: “O que mais preocupa você nas contas?”']],
+14:['“Pois nem mesmo o Filho do homem veio para ser servido, mas para servir…”','Marcos 10.45',['Você viu antes de ouvir o pedido. Se ninguém comentou, não desanime. Servir não vem com recibo.','Perceber é a metade mais rara. A outra é levantar e fazer, mesmo que seja só buscar um copo de água.','Tem dia que é cheio demais para reparar em alguém. Experimente uma pergunta na chegada: “O que pesou mais hoje?” A resposta mostra o que fazer.']],
+15:['“Arriscaram a vida por mim.”','Romanos 16.4, sobre Priscila e Áquila',['Abrir mão junto é bem diferente de um ceder calado. Vocês colocaram isso na mesa, e o peso ficou para dois.','Se a conversa parou no “depois a gente vê”, volte com uma coisa só, bem concreta: uma noite, um gasto ou um compromisso.','Essa pergunta assusta, porque parece perda. Comece por você: “Eu topo abrir mão disto por nós.” E não cobre a resposta na hora.']],
+16:['“Nenhuma palavra torpe saia da boca de vocês, mas apenas a que for útil para edificar os outros…”','Efésios 4.29',['Você colocou uma pausa entre o que sentiu e o que falou. É nesse segundo que muita rachadura deixa de acontecer.','Se uma palavra escapou no meio, ainda dá para consertar: “Falei mal. Deixa eu dizer de outro jeito.” Isso também constrói.','A boca costuma ser mais rápida do que a gente. Hoje, escolha uma conversa só, a da chegada em casa, e cuide da primeira frase.']],
+17:['“Os propósitos do coração do homem são águas profundas, mas quem tem discernimento os traz à tona.”','Provérbios 20.5',['Pedir expõe a gente, porque o outro pode dizer não. Mesmo assim, você falou com clareza, como Bartimeu fez diante de Jesus.','Talvez tenha ido um pouco de cobrança junto. Diga outra vez, só com a segunda parte: “Você pode…?”','Se você ainda não sabe bem do que precisa, escreva antes de falar. Bastam duas linhas: “Eu preciso de…” e “Você pode…?”']],
+18:['“Antes, seguindo a verdade em amor, cresçamos em tudo naquele que é a cabeça, Cristo.”','Efésios 4.15',['O começo “eu me sinto” abre uma porta que o “você nunca” costuma fechar. Guarde esse começo, porque ele serve para a próxima conversa também.','Uma conversa importante pode acontecer em duas ou três vezes. Se a de vocês parou no meio, combinem quando ela continua.','Esperar a hora certa é sabedoria. Só não deixe a hora certa virar nunca. Escolha um dia e avise: “Quero conversar com você com calma.”']],
+19:['“Dê-me um pouco de água.”','João 4.7, as primeiras palavras de Jesus à samaritana',['Você fez como Jesus no poço: chegou perto antes de tocar no assunto. Assim a verdade não chega como ataque.','Se a conversa esquentou, a aproximação ainda valeu. Respire e recomece pelo cuidado, não pelo assunto.','Nem todo dia tem uma conversa difícil, e isso é bom. Quando ela vier, sente-se ao lado, e não de frente, antes de dizer qualquer coisa.']]};
+/* 30/12: o fim dos Dias 6 a 19 fala com a pessoa; uma ideia por dia, sem repetir a tela "Para guardar" nem outro dia */
+const FIM_FALA={6:'Ainda hoje, faça uma gentileza sem esperar o troco. É assim que se sai do contrato.',
+7:'Hoje você olhou para si, e não para o erro do outro. Isso exige coragem. Pode descansar.',
+8:'Amanhã cedo, cumpra a primeira coisa que prometer. Nem que seja buscar o pão.',
+9:'Da próxima vez que a conversa apertar, pense em como Jesus trataria essa pessoa. Depois, responda.',
+11:'Você não precisa dar conta de tudo para cuidar bem do seu casamento. Hoje, basta estar por inteiro onde você estiver.',
+12:'Quando ouvir o seu nome em casa, hoje ou amanhã, vire o corpo inteiro para responder.',
+13:'Falar de dinheiro cansa. Terminem o dia com algo que não custa nada: uma música, uma lembrança, uma risada.',
+14:'Cuidar do outro não é esquecer de você. Se hoje quem precisa de ajuda é você, diga.',
+16:'Que a última palavra do dia, na sua casa, seja boa. Pode ser só um “durma bem”.',
+17:'O que você descobriu hoje não precisa sair tudo de uma vez. Uma frase verdadeira já é um bom começo.',
+18:'Ninguém aprende a conversar em um dia. Se tropeçar na frase, respire, sorria e comece de novo.',
+19:'Jesus conhecia a história inteira daquela mulher e ficou para conversar. Ele conhece a sua também.'};
 function voltaPendente(i){/* i = índice do dia de hoje (0 = Dia 1); pergunta sobre o Dia i */
  if(i<1||!feitos().includes(i)||lsg('fvp-volta-d'+i)!=='')return false;const dt=lsg('fvp-feito-data-'+i);return dt!==dloc()}
 function voltaQuando(i){const dt=lsg('fvp-feito-data-'+i);if(!dt)return 'último';const a=new Date(dt+'T12:00'),b=new Date(dloc()+'T12:00');return Math.round((b-a)/864e5)===1?'de ontem':'último'}
@@ -5666,11 +5708,11 @@ function voltaRender(i,name,E){const q=voltaQuando(i);
  view.innerHTML=`<div class="small" style="margin-top:4px">${name} · ${E.title}</div>${lab('Antes de começar')}<h3 class="t" style="font-size:1.5rem;line-height:1.25;margin-top:10px">Como foi o seu passo ${q==='último'?'do último dia':'de ontem'}?</h3>
  <div class="card" style="margin-top:12px"><div class="steplabel" style="color:var(--soft)">Dia ${i} · você levou este passo</div><p style="margin:6px 0 0;line-height:1.5">${PASSO[i]?PASSO[i]():''}</p></div>
  <div class="stack" style="gap:8px;margin-top:14px">${VOLTA_O.map((o,k)=>`<button class="opt" type="button" data-vi="${k}" aria-pressed="false"><b>${o[0]}</b></button>`).join('')}</div>
- ${VOLTA_O.map((o,k)=>`<div data-vr="${k}" hidden class="card mb" style="margin-top:14px"><div class="steplabel">Do Mentor</div><p style="margin:4px 0 0;line-height:1.5">${o[1]}</p><p style="font-family:var(--display);font-size:1.08rem;line-height:1.4;margin:12px 0 0">${o[2]}</p><p class="small" style="margin:2px 0 0">${o[3]}</p><details class="ctx" style="margin-top:10px"><summary style="font-weight:700;cursor:pointer">Saiba mais sobre este texto</summary><p style="margin-top:8px">${o[4]}</p></details></div>`).join('')}
+ ${VOLTA_D[i]?VOLTA_D[i][2].map((t,k)=>`<div data-vr="${k}" hidden class="card mb" style="margin-top:14px"><div class="steplabel">Do Mentor</div><p style="margin:4px 0 0;line-height:1.5">${t}</p></div>`).join('')+`<div id="vver" hidden style="margin:16px 2px 0"><div class="steplabel" style="color:var(--soft)">A palavra do Dia ${i}</div><p style="font-family:var(--display);font-size:1.08rem;line-height:1.4;margin:4px 0 0">${VOLTA_D[i][0]}</p><p class="small" style="margin:2px 0 0">${VOLTA_D[i][1]} (NVI)</p></div>`:''}
  <div id="vnota" hidden>${diaryBox('c1v'+i,'O que aconteceu, em uma frase. Ninguém mais vai ler.','Se quiser, anote como foi',1)}</div>
  <div class="navrow"><button class="btn ghost" id="back">Sair</button><button class="btn" id="next" disabled style="opacity:.45" title="Escolha uma opção para continuar">Continuar</button></div>`;
  {const t=view.querySelector('#vnota textarea');if(t)t.rows=2}bindDiary();let pick=null;
- view.querySelectorAll('[data-vi]').forEach(b=>b.onclick=()=>{pick=b.dataset.vi;view.querySelectorAll('[data-vi]').forEach(x=>x.setAttribute('aria-pressed',x===b));view.querySelectorAll('[data-vr]').forEach(d=>d.hidden=d.dataset.vr!==pick);$('#vnota').hidden=false;const n=$('#next');n.disabled=false;n.style.opacity='';n.title=''});
+ view.querySelectorAll('[data-vi]').forEach(b=>b.onclick=()=>{pick=b.dataset.vi;view.querySelectorAll('[data-vi]').forEach(x=>x.setAttribute('aria-pressed',x===b));view.querySelectorAll('[data-vr]').forEach(d=>d.hidden=d.dataset.vr!==pick);$('#vnota').hidden=false;{const v=$('#vver');if(v)v.hidden=false}const n=$('#next');n.disabled=false;n.style.opacity='';n.title='';const fm=view.querySelector('[data-vr="'+pick+'"]');if(fm){fm.style.scrollMarginTop='14px';setTimeout(()=>fm.scrollIntoView({behavior:'smooth',block:'start'}),350)}});
  $('#back').onclick=()=>go('journey');
  $('#next').onclick=()=>{if(pick==null)return;lss('fvp-volta-d'+i,pick);renderStep();view.scrollTop=0}}
 /* Lembrete diário (02/12): agenda do celular, sem servidor */
@@ -5713,6 +5755,63 @@ function lembSheet(passo,h){closeOverlays();
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-lemb],[data-lemb-nao]');if(!b)return;
  if(b.dataset.lembNao){lss('fvp-lembrete-nao',String(+lsg('fvp-lembrete-nao','0')+1));lss('fvp-lembrete-nao-dia',dloc());const c=b.closest('.lembc');if(c)c.remove();return}
  lembSheet(1)});
+
+const INST_ICONE="data:image/jpeg;base64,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";
+/* Instalar o app na tela do celular (30/12). Chaves sem 'fvp-' de propósito: valem só para este aparelho e não vão na Cópia da minha jornada */
+const INST=(()=>{
+ const LINK='https://facavalerapena.com.br/';
+ const UA=()=>navigator.userAgent;
+ const ios=()=>lembIOS(),andr=()=>/Android/i.test(UA());
+ const dentro=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+ /* navegador de dentro do Instagram, Facebook, WhatsApp etc.: dali não dá para instalar */
+ const embut=()=>/Instagram|FBAN|FBAV|FB_IAB|WhatsApp|musical_ly|Bytedance|; wv\)/i.test(UA())||(ios()&&!/Safari\//.test(UA()));
+ let aviso=null;
+ addEventListener('beforeinstallprompt',e=>{e.preventDefault();aviso=e});
+ addEventListener('appinstalled',()=>{aviso=null;lss('app-instalado','1');some();pronto()});
+ if(dentro())lss('app-instalado','1');
+ const cabe=()=>!window.REVER&&!dentro()&&!lsg('app-instalado')&&(ios()||andr());
+ const some=()=>document.querySelectorAll('.inst,[data-inst-linha]').forEach(x=>x.remove());
+ function card(){/* 30/12 (ok do Marco): no topo só até concluir o Dia 1; depois fica a linha no fim da tela */if(!cabe()||lsg('app-instalar-nao')||feitos().length)return '';
+  const chrome=embut()&&andr(),t=chrome?'Abrir no Chrome':ios()||embut()?'Ver como fazer':'Instalar o app';
+  return `<div class="inst"><div class="il"><img src="${INST_ICONE}" alt=""><div><b>Deixe o Faça Valer a Pena na tela do seu celular</b><div class="small">${chrome?'Para instalar, abra primeiro no Chrome.':'Fica mais fácil voltar todos os dias.'}</div></div></div><div class="row"><button type="button" class="btn ghost" data-inst="nao">Agora não</button><button type="button" class="btn" data-inst="sim">${t}</button></div></div>`}
+ const linha=()=>cabe()?'<button type="button" data-inst="sim" data-inst-linha>Instalar o app no celular ›</button>':'';
+ const S=p=>`<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
+ const COMP=S('<path d="M12 15V3.5M8 7l4-4 4 4M7.5 10.5H6a1 1 0 0 0-1 1V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-8.5a1 1 0 0 0-1-1h-1.5"/>'),
+  MAIS=S('<rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8.5v7M8.5 12h7"/>'),
+  PONTOS=S('<path d="M12 5v.01M12 12v.01M12 19v.01" stroke-width="3.2"/>'),
+  TRACOS=S('<path d="M5 7h14M5 12h14M5 17h14"/>'),
+  FORA=S('<path d="M13 5h6v6M19 5l-8 8M17 14v4a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1h4"/>');
+ const passo=(ic,t,s)=>`<div class="insp"><i>${ic}</i><div>${t}${s?`<span class="small">${s}</span>`:''}</div></div>`;
+ function folha(titulo,corpo,fim){closeOverlays();
+  screen.insertAdjacentHTML('beforeend',`<div class="sheet-bg" id="sb"><div class="sheet" role="dialog" aria-label="Instalar o app"><div class="grab"></div><div class="inst-t">${titulo}</div>${corpo}<button type="button" class="btn" id="sx">${fim||'Entendi'}</button></div></div>`);
+  $('#sx').onclick=closeOverlays;$('#sb').onclick=e=>{if(e.target.id==='sb')closeOverlays()};
+  const c=$('#instcp');if(c)c.onclick=()=>{const ok=()=>{c.textContent='Endereço copiado'};try{navigator.clipboard.writeText(LINK).then(ok,()=>{c.textContent='facavalerapena.com.br'})}catch(e){c.textContent='facavalerapena.com.br'}}}
+ const pronto=()=>folha('O app está no seu celular.','<p style="margin:0;line-height:1.5">Procure a folha de outono na tela do celular e abra por ela.</p>','Continuar');
+ function foraDaqui(){const n=ios()?'Safari':'Chrome';
+  folha(`Primeiro, abra no ${n}`,passo(ios()?S('<path d="M5 12h.01M12 12h.01M19 12h.01" stroke-width="3.2"/>'):PONTOS,'Toque nos <b>três pontinhos</b>, no canto da tela.')+passo(FORA,`Escolha <b>Abrir no ${ios()?'navegador':'Chrome'}</b>.`,'O nome pode mudar um pouco: “navegador externo”, por exemplo.')+`<p class="small" style="margin:0">Se não encontrar, copie o endereço e cole no ${n}.</p><button type="button" class="btn ghost" id="instcp">Copiar o endereço</button>`)}
+ function comoFazer(){
+  if(ios()){const cr=/CriOS/.test(UA()),sf=!/CriOS|FxiOS|EdgiOS|OPiOS|GSA/.test(UA());
+   folha('Em 2 passos, na tela do seu iPhone',
+    passo(COMP,'Toque em <b>Compartilhar</b>.',sf?'Se não aparecer, toque antes nos três pontinhos, ao lado do endereço.':cr?'Fica ao lado do endereço do site.':'Fica no menu do navegador.')
+    +passo(MAIS,'Escolha <b>Adicionar à Tela de Início</b> e confirme em <b>Adicionar</b>.','Talvez precise rolar a lista para baixo.')
+    +(feitos().length?'<p class="small" style="margin:0">Você já começou a jornada aqui. No iPhone, o app instalado abre do início. Antes, guarde a <b>Cópia da minha jornada</b> e traga para o app depois.</p><button type="button" class="btn ghost" data-go="copia">Cópia da minha jornada</button>':'<p class="small" style="margin:0">Depois, abra pela folha de outono e comece a jornada por lá.</p>'));return}
+  const sm=/SamsungBrowser/.test(UA());
+  folha('Em 2 passos, na tela do seu celular',
+   sm?passo(TRACOS,'Toque no <b>menu</b> de três tracinhos, embaixo.')+passo(MAIS,'Escolha <b>Adicionar página a</b> e depois <b>Tela inicial</b>.')
+   :passo(PONTOS,'Toque nos <b>três pontinhos</b> do navegador, no alto da tela.')+passo(MAIS,'Escolha <b>Instalar app</b> e confirme.','Em alguns celulares aparece “Adicionar à tela inicial”.')
+   +'<p class="small" style="margin:0">Não apareceu? No mesmo menu, toque em “Abrir no Chrome” e tente de novo.</p>')}
+ async function instalar(){
+  if(embut()){
+   if(andr()){location.href='intent://facavalerapena.com.br/#Intent;scheme=https;package=com.android.chrome;end';setTimeout(()=>{if(!document.hidden)foraDaqui()},1500)}
+   else foraDaqui();
+   return}
+  if(aviso){const a=aviso;aviso=null;try{await a.prompt();return}catch(e){}}
+  comoFazer()}
+ document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-inst]');if(!b)return;
+  if(b.dataset.inst==='nao'){lss('app-instalar-nao','1');document.querySelectorAll('.inst').forEach(x=>x.remove());return}
+  instalar()});
+ return {card,linha};
+})();
 
 /* Dia 2 · duas árvores (26/11) */
 const BD=(()=>{
@@ -6144,7 +6243,7 @@ window.P8API={feito:function(d){if(d>35&&d<41&&typeof markDone==='function')mark
 
 (function(){
  var S=document.getElementById('screen'),V=document.getElementById('view');
- function dia2(){return CURV==='encounter'&&state.track==='cas'&&state.enc===1&&state.step<CAS[1].screens.length}
+ function dia2(){return CURV==='encounter'&&state.track==='cas'&&state.enc===1&&state.step<CAS[1].screens.length&&!V.querySelector('[data-vi]')}
  function pinta(){var on=dia2();S.classList.toggle('d2',on);S.classList.toggle('ab2',on&&!state.step);S.style.backgroundSize=S.style.backgroundPosition='';if(!on)return;S.classList.add('novo');carrega();
   if(!state.step){abre();pousa()}if(state.step===2)fim()}
  
@@ -6439,7 +6538,7 @@ document.getElementById('view').addEventListener('click',function(e){if(window._
 /* Visual novo dos Dias 3 a 20, 25/12. Só o visual: junta cada pergunta e suas respostas num cartão de vidro. */
 (function(){
  var S=document.getElementById('screen'),V=document.getElementById('view');
- function vale(){return CURV==='encounter'&&state.track==='cas'&&state.enc>1&&state.enc<20&&state.step<CAS[state.enc].screens.length}
+ function vale(){return CURV==='encounter'&&state.track==='cas'&&(state.enc>1||state.enc===1&&!!document.querySelector('#view [data-vi]'))&&state.enc<20&&state.step<CAS[state.enc].screens.length}
  function junta(){
   new Set([].map.call(V.querySelectorAll('.opt'),function(o){return o.parentElement})).forEach(function(s){
    if(s.closest('.vq')||s.children.length<2||s.matches('.dyn')||s.querySelector(':scope>:not(.opt)'))return;
@@ -6463,7 +6562,7 @@ document.getElementById('view').addEventListener('click',function(e){if(window._
  function tira(){var c=S.querySelector('.capa');if(c)c.remove();S.classList.remove('comcapa');var m=document.querySelector('meta[name=theme-color]');if(m&&m.dataset.k){m.content=m.dataset.k;delete m.dataset.k}}
  function capa(){
   var no=CURV==='encounter'&&state.track==='cas',a=no&&A[state.enc];
-  S.classList.toggle('semtit',!!(a&&a[4]&&!state.step));
+  S.classList.toggle('semtit',!!(a&&a[4]&&!state.step&&!document.querySelector('#view [data-vi]')));
   tira();if(!a||state.step||visto===state.enc)return;
   var d=document.createElement('div'),m=document.querySelector('meta[name=theme-color]');d.className='capa '+a[0];
   d.innerHTML=a[1]+'<div class="tx"><div class="steplabel">'+a[2]+'</div><h3>'+a[3]+'</h3></div><div class="navrow"><button class="btn ghost" type="button">Sair</button><button class="btn" type="button">Continuar</button></div>';
@@ -6670,6 +6769,9 @@ document.getElementById('view').addEventListener('click',function(e){if(window._
 :root[data-tema="escuro"] .passo .ic{border-color:var(--deep-tx);color:var(--deep-tx)}
 :root[data-tema="escuro"] [style*="background:#FBF6EE"],:root[data-tema="escuro"] [style*="background:#F5EDE0"],:root[data-tema="escuro"] [style*="background:#FBF9F5"],:root[data-tema="escuro"] #d20p,:root[data-tema="escuro"] .d17meu,:root[data-tema="escuro"] .ajmp,:root[data-tema="escuro"] .d6doc{--ground:#EFDDC6;--paper:#FAF0E2;--ink:#1E2E2A;--soft:#5E625A;--line:#E6D0B2;--deep:#1F4E4A;--deep-ink:#FBF9F5;--deep-tx:#1F4E4A;--cmv:#2F6B4F;--oc:#8a6d3b;--tc:#A9573F;--dawn:#B07D24;--dawn-soft:#F3D9B8;--help:#B4412F;--help-soft:#F7E3DC;--chip:#F3E2CB;--gold-btn:#946519;--gold-text:#7E5512;--mbtx:#1A1A1A;color-scheme:light;color:#1E2E2A}
 :root[data-tema="escuro"] [style*="background:#fff;color:inherit"]{background:var(--chip)!important;color:var(--ink)!important}
+
+/* correcoes-30-12 */
+@media(max-width:345px){#topbar{gap:4px!important}#topbar .tbl{overflow:visible}#topbar .brandbtn{font-size:.8rem!important;overflow:visible;gap:4px}#topbar .brandbtn svg{display:none}#topbar .langbtn{padding:6px 7px}#topbar .helpbtn{padding:6px 9px}}
 </style><script>
 /* Cenas dos Dias 3 a 19 (25/12). Cada função devolve o HTML da cena; os textos e as contas das respostas continuam em cada dia. */
 var IM25=(function(){
@@ -6774,7 +6876,7 @@ function d7q(q){pre('7q');var on=function(k){return !!(q[k]&&!q.s)},a=QA||{},n=0
  var h=[['d','Deus'],['f','A família'],['a','Os amigos']].map(function(x){var o=on(x[0]),v=o&&!a[x[0]];if(o)n++;if(v)s++;return '<span class="'+(o?'on':'')+(v?' nv5':'')+'">'+x[1]+'</span>'}).join('');
  return caixa('d7qs','As alianças do dia do sim. Quem estava lá: '+([['d','Deus'],['f','a família'],['a','os amigos']].filter(function(x){return on(x[0])}).map(function(x){return x[1]}).join(', ')||'ainda sem resposta'),img('aliancas')+'<i class="lz7" style="opacity:'+n/3+'"></i><div class="nm7">'+h+'</div>','')}
 function d10(g,sol){pre(10);var f=sol?'d10-sol':g<=64?'guardachuva':g<=110?'d10-perto':g<=160?'d10-dividindo':'d10-separados';
- return caixa('d10sc',sol?'A chuva passou e vocês dois continuam juntos no caminho':g<=64?'Os dois juntos, debaixo de um guarda-chuva só':'Os dois caminhando na chuva, a '+(g>150?'uma distância grande':'alguma distância')+' um do outro','<div class="ch10" style="--a:'+(sol?1:luzC(LG==null?g:LG))+';--b:'+(sol?1:luzC(g))+'">'+troca(10,f)+'</div>'+(sol?'':'<i class="chv" style="opacity:'+(.12+Math.max(0,g-40)/190*.8).toFixed(2)+'"></i>'),LG=g)}
+ return caixa('d10sc',sol?'A chuva passou e vocês dois continuam juntos no caminho':g<=64?'Os dois juntos, debaixo de um guarda-chuva só':'Os dois caminhando na chuva, a '+(g>150?'uma distância grande':'alguma distância')+' um do outro','<div class="ch10" style="--a:'+(sol?1:luzC(LG==null?g:LG))+';--b:'+(sol?1:luzC(g))+'">'+troca(10,f)+'</div>'+(sol?'':'<i class="chv" style="opacity:'+(.12+Math.max(0,g-40)/190*.8).toFixed(2)+'"></i>'),(LG=g,''))}
 var LG=null;function luzC(g){return (1.16-(g-40)/190*.6).toFixed(2)}
 /* Dia 11: a foto dos dois, dividida nos 7 dias; cada dia juntos acende um pedaço */
 var PM=null;
@@ -6806,8 +6908,8 @@ function v19(j,nm){var c=document.querySelector('.d19sc');if(!c)return;c.dataset
 function d18(n,ou){pre(18);var f=n<0?'costas-'+ou+Math.min(3,-n):n===0?'distancia':n<3?'perto'+n:'juntos';
  return caixa('d18sc',n<0?'O outro virou de costas':n>=3?'Vocês dois juntos, de frente':n>0?'O outro se aproximou, de frente':'Os dois estão a uma certa distância, de frente',troca(18,'cam-'+f))}
 /* Regra do Marco (26/12): tocou numa resposta, a tela volta para a imagem, a mudança acontece à vista e só depois desce para a resposta. */
-var L=null,ROLA=Element.prototype.scrollIntoView;
-Element.prototype.scrollIntoView=function(){if(L&&this.closest&&this.closest('#view')){L.fila=[this,arguments];return}
+var VEZ=0,L=null,ROLA=Element.prototype.scrollIntoView;
+Element.prototype.scrollIntoView=function(){if(L&&this.closest&&this.closest('#view')){if(!(this.classList.contains('fl')&&document.querySelector('#view .im25')))L.fila=[this,arguments];return}
  /* o cartão do versículo não empurra a cena para fora da tela enquanto ela se move */
  if(this.classList.contains('fl')&&document.querySelector('#view .im25'))return;
  return ROLA.apply(this,arguments)};
@@ -6816,7 +6918,7 @@ function solta(){var v=document.getElementById('view');if(v)v.classList.remove('
 function larga(){if(!L)return;var l=L;L=null;solta();if(!l.vista)l.pos.forEach(function(f){f()})}
 function cenaDe(b){var r=null;document.querySelectorAll('#view .im25,#view .mesaQ .st').forEach(function(c){if(c.offsetParent&&(c.compareDocumentPosition(b)&4))r=c});return r}
 function sinal(c){var i=c.querySelectorAll('img');return [c.getAttribute('aria-label'),c.dataset.sc,c.dataset.muda,i.length&&!c.matches('.st')?i[i.length-1].getAttribute('src'):'',c.textContent,c.querySelectorAll('.on').length,(c.innerHTML.match(/--[bq]:[^;"]+/g)||[]).join()].join('|')}
-document.addEventListener('click',function(v){var b=v.target.closest&&v.target.closest('#view .opt,#view #d7sem');
+document.addEventListener('click',function(v){VEZ++;var b=v.target.closest&&v.target.closest('#view .opt,#view #d7sem');
  if(!b){larga();return}
  var c=cenaDe(b);if(!c){larga();return}
  var l=L={pos:L&&!L.vista?L.pos:[],vista:0,fila:null},a=sinal(c),w=document.getElementById('view'),varias=b.closest('#d7qb')||b.id==='d7sem';w.classList.add('espera');
@@ -6826,9 +6928,11 @@ document.addEventListener('click',function(v){var b=v.target.closest&&v.target.c
   var u=null,n=0;(function olha(){if(L!==l)return;var y=c.getBoundingClientRect().top;if((y!==u||n<3)&&n<24){u=y;n++;setTimeout(olha,55);return}
    l.vista=1;solta();l.pos.forEach(function(f){f()});
    if(!mudou&&c.matches('.im25')){var p=document.createElement('i');p.className='luz5 um5';(c.querySelector('.ft')||c).appendChild(p);setTimeout(function(){p.remove()},2200)}
-   setTimeout(function(){if(L!==l)return;L=null;if(varias){var q=document.getElementById('d7qb');if(q)ROLA.call(q,{behavior:'smooth',block:'nearest'});return}
+   setTimeout(function(){if(L!==l)return;L=null;if(varias){/* pode marcar mais de um: volta às opções e, se a pessoa parar, desce sozinha até a resposta (30/12) */
+     var q=document.getElementById('d7qb'),t=document.getElementById('d7qt'),so=b.id==='d7sem'||q&&!q.querySelector('.opt:not(.dysel)');if(q&&!so)ROLA.call(q,{behavior:'smooth',block:'nearest'});
+     var z=++VEZ;setTimeout(function(){if(z!==VEZ||!t||!t.isConnected||!q.querySelector('.dysel')&&!so)return;t.style.scrollMarginTop=so?'14px':'120px';ROLA.call(t,{behavior:'smooth',block:'start'})},so?0:2600);return}
     var f=l.fila;if(f&&f[0].isConnected&&f[0]!==c)ROLA.apply(f[0],f[1])},mudou?2500:1500)})()},90)},true);
-['touchmove','wheel'].forEach(function(x){document.addEventListener(x,function(){larga()},{passive:true})});
+['touchmove','wheel'].forEach(function(x){document.addEventListener(x,function(){VEZ++;larga()},{passive:true})});
 return {U:U,v19:v19,d3:d3,d4:d4,falta4:falta4,enche4:enche4,ora4:ora4,toque4:toque4,d9p:d9p,d5:d5,d6:d6,d7:d7,d7q:d7q,d8:d8,d9:d9,d10:d10,d11:d11,d12:d12,d16:d16,d17:d17,d18:d18,d19:d19}
 })();
 /* Dia 19 · A escolha no poço (27/12, ideia e fotos do Marco). Texto do Marco na íntegra em estudos/dia19-poco/texto-do-marco-27-12.md.
