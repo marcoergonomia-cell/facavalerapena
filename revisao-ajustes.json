@@ -1,7 +1,7 @@
 [
  [
   "/* um toque leva até a próxima mudança que se vê */\nfunction pula(){if(!fila.length||Date.now()-abriu<3500)return;var v=ft().querySelector('.pl19[data-k=chega] video');if(v&&!v.ended&&v.duration)v.currentTime=v.duration-.04;clearTimeout(fila[0].h);while(fila.length&&fila[0][0]===0)fila.shift()[1]();faz()}\n",
-  "/* 31/12 (Marco: \"precisa ter o touch se quiser acelerar\"): cada toque leva direto à próxima fala, sem parar no silêncio entre uma e outra.\n   Só para antes da fala numa cena que se vê sem texto (a corrida). Sem aviso na tela (\"Nao precisa colocar nada\"). */\nfunction pula(){if(!fila.length||Date.now()-abriu<250)return;var v=ft().querySelector('.pl19[data-k=chega] video');if(v&&!v.ended&&v.duration)v.currentTime=v.duration-.04;clearTimeout(fila[0].h);\n var m,f=ft();novo=andou=0;while((m=fila.shift())){m[1]();if(novo||ft()!==f||andou&&fila.length&&fila[0][0]>=5000)break}if(ft()!==f)return;/* no toque a imagem troca logo, sem a passagem lenta */var u=f.lastElementChild;while(u&&!u.matches('.pl19'))u=u.previousElementSibling;if(u&&andou)u.style.transitionDuration='.35s';prox()}\n"
+  "/* 31/12 (Marco: \"precisa ter o touch se quiser acelerar\"): cada toque leva direto à próxima fala, sem parar no silêncio entre uma e outra.\n   Só para antes da fala numa cena que se vê sem texto (a corrida). Sem aviso na tela (\"Nao precisa colocar nada\"). */\nfunction pula(){if(!fila.length||Date.now()-abriu<250)return;var v=ft().querySelector('.pl19[data-k=chega] video');if(v&&!v.ended&&v.duration)v.currentTime=v.duration-.04;clearTimeout(fila[0].h);\n var m,f=ft();novo=andou=0;while((m=fila.shift())){m[1]();if(novo||ft()!==f||andou&&fila.length&&fila[0][0]>=3000)break}if(ft()!==f)return;/* no toque a imagem troca logo, sem a passagem lenta */var u=f.lastElementChild;while(u&&!u.matches('.pl19'))u=u.previousElementSibling;if(u&&andou)u.style.transitionDuration='.35s';prox()}\n"
  ],
  [
   "function toca(ms){para()",
@@ -25,7 +25,7 @@
  ],
  [
   "var FALA4=[FALA[0],FALA[1],",
-  "/* 31/12 (Marco: \"ele comete uma agressão verbal [...] nao merece nenhuma validação\"; \"Pode\"): sem dar razão a quem humilhou; honra para o marido, respeito para a esposa */\nvar HONRA=[['{Ela|Ele} errou ao esconder a dívida, e isso precisa ser conversado. Mas nada justifica chamar {a sua esposa de maluca|o seu marido de maluco}. Isso não é desabafo. É agressão verbal.','{Honrar a esposa|Respeitar o marido} não é só para quando {ela|ele} acerta. Cobrar o erro é justo. Humilhar, nunca. A verdade veio, mas não encontrou espaço para ser trabalhada. Se palavras assim já saíram da sua boca, peça perdão a {ela|ele}.'],\n '{“[…] maridos, sejam sábios no convívio com suas mulheres e tratem‑nas com honra […]”|“[…] e a mulher trate o marido com todo o respeito.”}','{Pedro, aos maridos · 1 Pedro 3.7 (NVI)|Paulo, à igreja de Éfeso · Efésios 5.33 (NVI)}'];\nfunction honra(){return '<div class=\"card gd19\"><p style=\"font-size:1.16rem\">'+T(HONRA[1])+'</p><small style=\"display:block;margin-top:10px;color:#F7D793;font-weight:700\">'+T(HONRA[2])+'</small></div>'}\nvar FALA4=[HONRA[0],FALA[1],"
+  "/* 31/12 (Marco: \"ele comete uma agressão verbal [...] nao merece nenhuma validação\"; \"Pode\"): sem dar razão a quem humilhou; honra para o marido, respeito para a esposa */\nvar HONRA=[['{Ela|Ele} errou ao esconder a dívida, e isso precisa ser conversado. Mas nada justifica chamar {a sua esposa de maluca|o seu marido de maluco}. Isso não é desabafo. É agressão verbal.','{Honrar a esposa|Respeitar o marido} não é só para quando {ela|ele} acerta. Cobrar o erro é justo. Humilhar, nunca. A verdade veio, mas não encontrou espaço para ser trabalhada. Se palavras assim já saíram da sua boca, peça perdão a {ela|ele}.'],\n '{“[…] maridos, sejam sábios no convívio com suas mulheres e tratem‑nas com honra […]”|“[…] e a mulher trate o marido com todo o respeito.”}','{Pedro, aos maridos · 1 Pedro 3.7 (NVI)|Paulo, à igreja de Éfeso · Efésios 5.33 (NVI)}'];\nfunction honra(){return '<div class=\"card gd19\"><p style=\"font-size:1.16rem\">'+T(HONRA[1])+'</p><small style=\"display:block;margin-top:10px;color:#F7D793;font-weight:700\">'+T(HONRA[2])+'</small></div>'}\nvar FALA4=[HONRA[0],['Não houve gritos, mas também não houve conversa. {Ela|Ele} esperou o “depois”, e o “depois” não chegou.','Problema precisa ser resolvido. É na conversa que o casal trata os pequenos detalhes, antes que se tornem grandes problemas. Quando a gente evita, vira uma bola de neve, e fica muito mais difícil resolver.','Se hoje não dá, tudo bem. Mas marque a hora: “Amanhã, depois do jantar, a gente conversa.” E cumpra.'],"
  ],
  [
   "+mentor(FALA4[j]);if(!avisou){avisou=true;h+=j===0?NEM.replace(' Às vezes o outro ainda se defende.',''):NEM}return h}",
@@ -38,5 +38,21 @@
  [
   "[1500,function(){conta('Sábado, fim de tarde no sítio.')}]",
   "[1500,function(){conta('Sábado, fim de tarde no sítio.');novo=0/* um toque na abertura já leva à corrida */}]"
+ ],
+ [
+  "n==='poco'?'p19-'+n",
+  "n==='poco'||/^varanda/.test(n)?'p19-'+n"
+ ],
+ [
+  "  casal('calado',17000),calma(1600),plano(function(){ft().querySelector('.pl19[data-k=calado]').classList.add('noite')}),narra('Anoitece, e ninguém toca no assunto.','',1800,500),\n  pensa('outro','Criei coragem para contar, mas parece que {ele|ela} nem se importou.',",
+  "  casal('vai',9000),calma(3200),varanda(),\n  f('outro','Você disse que a gente ia conversar depois...',900,700),f('eu','Hoje não. Estou {cansado|cansada}.',500,1300),\n  plano(function(){foto('vazia',VAR[2],VAR[2],10);ft().lastChild.classList.add('lento')}),calma(3400),\n  pensa('outro','Criei coragem para contar, mas parece que {ele|ela} nem se importou.',"
+ ],
+ [
+  "var vistas={};\nfunction pergunta()",
+  "/* a noite do \"depois\" (31/12, ideia e foto do Marco): a varanda escurece, um espera a conversa, e quem evitou sai da cadeira */\n['varanda-tarde','varanda-noite','vazia'].forEach(function(n){FOTO[n]=[0,700,1512,1890]});\nPERTO.ele['varanda-tarde']=PERTO.ele['varanda-noite']=PERTO.ele.vazia={eu:[1045,1368],outro:[565,1402]};PERTO.ela['varanda-tarde']=PERTO.ela['varanda-noite']=PERTO.ela.vazia={eu:[565,1402],outro:[1045,1368]};\nBOCAELE['varanda-noite']=BOCAELE.vazia={eu:[992,1518,-1],outro:[606,1530,1]};BOCAELA['varanda-noite']=BOCAELA.vazia={eu:[606,1530,1],outro:[992,1518,-1]};\nvar VAR=[[0,700,1512],[60,790,1400],[165,960,1210]];\nfunction varanda(){return [].concat(plano(function(){foto('varanda-tarde',VAR[0],VAR[1],3600);ft().lastChild.classList.add('lento')}),calma(4000),\n plano(function(){foto('varanda-noite',VAR[1],VAR[1],10);ft().lastChild.classList.add('lento')}),calma(3000),dois('varanda-noite',VAR[1],VAR[2],7000))}\nvar vistas={};\nfunction pergunta()"
+ ],
+ [
+  "vistas[j]=1;if(j<3)ult=j;",
+  "vistas[j]=1;if(j<3)ult=j;if(j===1)['vai','varanda-tarde','varanda-noite','vazia'].forEach(function(n){(new Image()).src=IM25.U(nome(n)+'.jpg')});"
  ]
 ]
