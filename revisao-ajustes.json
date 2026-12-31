@@ -1,1 +1,10 @@
-[]
+[
+ [
+  "function falaCx(c,o){var f=function(t){return e(t.replace(/@/g,g()).replace('{cj}',cj()))},n=c.tras.length-1;",
+  "/* 31/12: quem decide junto (2) ou evita o assunto (3) ouve outro trecho do meio, no lugar do \"tras\" */\nvar CXM=[[\"Vocês decidiram juntos, e isso vale mais do que a quantia que deram. Protejam esse acordo: combinem agora o que vão responder se ele pedir de novo.\", \"Quando um assunto sempre termina em briga, a gente aprende a fugir dele. Comecem sem decidir nada: cada um diz só o que teme.\"], [\"Vocês deram o que podiam dar, e decidiram a dois. Isso também é honrar. A culpa pode aparecer mesmo assim. Quando aparecer, conte, para ninguém carregar sozinho.\", \"Sem conversa, quem decide é a pressa. Escolham um dia calmo para falar disso, antes de a necessidade chegar.\"], [\"Vocês falaram com uma só voz, e isso protege a casa. Se alguém se magoar, lembrem: o limite é dos dois, e não de um contra a família do outro.\", \"O que não foi resolvido volta na próxima visita. Não comecem por quem errou. Comecem por esta pergunta: “O que doeu em você naquele dia?”\"], [\"Vocês escolheram, em vez de só aceitar o convite. Protejam isso: olhem juntos a agenda do próximo mês antes que os outros a preencham.\", \"Esse desconforto pode ser alguém se sentindo deixado para depois. Falem de um encontro só, o próximo, e não de todos de uma vez.\"], [\"Perguntar antes de defender faz bem ao casamento. Continue perguntando. Ninguém conhece a história do outro de uma vez só.\", \"Perceber isso já muda a conversa. Ninguém chega ao casamento de mãos vazias. Cada um traz um jeito de amar, de brigar e de receber visita.\"]];\nfunction falaCx(c,o){var f=function(t){return e(t.replace(/@/g,g()).replace('{cj}',cj()))},tr=o[1]>1?[CXM[C.indexOf(c)][o[1]-2]]:c.tras,n=o[1]>1?-1:tr.length-1;"
+ ],
+ [
+  "+c.tras.map(function(t,i){return '<p'+",
+  "+tr.map(function(t,i){return '<p'+"
+ ]
+]

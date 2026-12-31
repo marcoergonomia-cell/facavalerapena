@@ -1,5 +1,6 @@
 /* Pontos da revisão final. id: {d: dia, nome, faz, olha, passo: tela do dia (1 a 20), ate: texto da tela em que a cena espera, prefere: resposta a tocar no caminho} */
 window.REVISAO=[
+ {id:'f2',d:2,nome:'O Mentor responde · Dia 2',faz:'Marque uma resposta de quem decide junto. Depois, troque por uma de quem evita o assunto e compare. Faça isso nas cinco caixas.',olha:'O meio da fala do Mentor combina com cada resposta?',passo:1},
  {id:'f7',d:7,nome:'O Mentor responde · Dia 7',faz:'Marque três respostas de quem não assume e, na quarta, marque "Em paz".',olha:'A fala do Mentor combina com o que você marcou?',passo:3},
  {id:'f10',d:10,nome:'O Mentor responde · Dia 10',faz:'Marque respostas de quem se fecha, finge que está tudo bem ou fica em silêncio. Depois, toque em Continuar.',olha:'A frase de Martin Luther King Jr. ficou natural na sua fala?',passo:3},
  {id:'f33',d:33,nome:'O Mentor responde · Dia 33',faz:'Escolha "Eu fui ferido(a)". Mais adiante, marque "Continua acontecendo" e, no fim, "Já perdoei, e a dor voltou".',olha:'As falas acolhem quem ainda sente a dor?'},
