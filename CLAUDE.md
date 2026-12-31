@@ -1,6 +1,6 @@
 # Faça Valer a Pena · Guia de como trabalhamos
 
-> Leia tudo antes de propor ou mexer em qualquer coisa. Este guia vale para qualquer conversa nova (Claude ou outra IA) que trabalhe no app. Última atualização: 30/12/2026.
+> Leia tudo antes de propor ou mexer em qualquer coisa. Este guia vale para qualquer conversa nova (Claude ou outra IA) que trabalhe no app. Última atualização: 31/12/2026.
 
 ## 1. O que é o app
 - Jornada **"40 dias de jornada a dois"** (subtítulo "Comece por você."), para casais: **mentoria cristã com princípios bíblicos**. Não é psicologia, terapia nem terapia de casal.
@@ -102,9 +102,10 @@ Nome da chave não muda sem o Marco decidir (ex.: chave 3 é Entrega, não "Parc
   - Dinâmicas dos Dias 8 e 10 abrem com texto curto (aprovado); a do Dia 6 fica como está.
   - Pilar 5: "Olhe de novo a cena" no lugar de "Quase!". Em estudo, sem ok: mudar a participação nos Dias 22 e 24.
   - O cartão "Palavra do Mentor · em breve" FICA: o Marco vai gravar.
-  - Cartão "Instalar o app" logo abaixo de "Que bom ter você aqui.", só até concluir o Dia 1; depois, só a linha no fim da tela. Código em prototipo/previa-instalar/, último passo do build.sh.
+  - Cartão "Instalar o app" logo abaixo de "Que bom ter você aqui.", só até concluir o Dia 1; depois, só a linha no fim da tela. Código em prototipo/previa-instalar/, no fim do build.sh.
   - Dia nunca aberto e sem internet: aviso com a cara do app (sw.js, feito pelo montar_site.py).
   - Código em prototipo/previa-correcoes-30-12/ (fix3.py), depois do escuro.py e da casa do Dia 21.
+- **Tela "Sobre o Mentor" (31/12/2026, escolha do Marco):** foto da família, os três abraçados, entre o título e o nome (`mentor-foto.jpg`). O texto não mudou. Código em prototipo/previa-foto-mentor/app.py, último passo do build.sh.
 - Alertas: Ef 4.29 é do Pilar 4 · toque no P5 = carinho do dia a dia (sexualidade = P6) · Emaús (Lc 24) guardado para o Pilar 8.
 
 ## 8. Já recusado (não propor de novo)
