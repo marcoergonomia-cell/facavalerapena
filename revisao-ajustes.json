@@ -1,0 +1,38 @@
+[
+ [
+  "/* um toque leva até a próxima mudança que se vê */\nfunction pula(){if(!fila.length||Date.now()-abriu<3500)return;var v=ft().querySelector('.pl19[data-k=chega] video');if(v&&!v.ended&&v.duration)v.currentTime=v.duration-.04;clearTimeout(fila[0].h);while(fila.length&&fila[0][0]===0)fila.shift()[1]();faz()}\n",
+  "/* 31/12 (Marco: \"precisa ter o touch se quiser acelerar\"): cada toque leva direto à próxima fala, sem parar no silêncio entre uma e outra.\n   Só para antes da fala numa cena que se vê sem texto (a corrida). Sem aviso na tela (\"Nao precisa colocar nada\"). */\nfunction pula(){if(!fila.length||Date.now()-abriu<900)return;var v=ft().querySelector('.pl19[data-k=chega] video');if(v&&!v.ended&&v.duration)v.currentTime=v.duration-.04;clearTimeout(fila[0].h);\n var m,f=ft();novo=0;while((m=fila.shift())){andou=0;m[1]();if(novo||ft()!==f||andou&&fila.length&&fila[0][0]>=5000)break}if(ft()===f)prox()}\n"
+ ],
+ [
+  "function toca(ms){para()",
+  "var novo=0,andou=0;\nfunction toca(ms){para()"
+ ],
+ [
+  "function diz(q,t,forte,v,pensa){cala();",
+  "function diz(q,t,forte,v,pensa){novo=1;cala();"
+ ],
+ [
+  "function conta(t,v){cala();",
+  "function conta(t,v){novo=1;cala();"
+ ],
+ [
+  "function plano(f){return [[0,f]]}",
+  "function plano(f){return [[0,function(){andou=1;f()}]]}"
+ ],
+ [
+  " if(e.target.closest('button,a,input,textarea,select,label,summary,details,[contenteditable],.mb'))return;\n const r=view.getBoundingClientRect();if(e.clientX-r.left<r.width*.22){e.preventDefault();if(state.step<1)go('journey');else voltaEstudo(state.step-1)}});",
+  " /* 31/12 (Marco: \"Quando eu toco vai direto para essa tela\"): o toque no lado esquerdo da tela voltava uma tela. Agora só voltam o botão Voltar, a seta e a barrinha do alto. */\n});"
+ ],
+ [
+  "var FALA4=[FALA[0],FALA[1],",
+  "/* 31/12 (Marco: \"ele comete uma agressão verbal [...] nao merece nenhuma validação\"; \"Pode\"): sem dar razão a quem humilhou; honra para o marido, respeito para a esposa */\nvar HONRA=[['{Ela|Ele} errou ao esconder a dívida, e isso precisa ser conversado. Mas nada justifica chamar {a sua esposa de maluca|o seu marido de maluco}. Isso não é desabafo. É agressão verbal.','{Honrar a esposa|Respeitar o marido} não é só para quando {ela|ele} acerta. Cobrar o erro é justo. Humilhar, nunca. A verdade veio, mas não encontrou espaço para ser trabalhada. Se palavras assim já saíram da sua boca, peça perdão a {ela|ele}.'],\n '{“[…] maridos, sejam sábios no convívio com suas mulheres e tratem‑nas com honra […]”|“[…] e a mulher trate o marido com todo o respeito.”}','{Pedro, aos maridos · 1 Pedro 3.7 (NVI)|Paulo, à igreja de Éfeso · Efésios 5.33 (NVI)}'];\nfunction honra(){return '<div class=\"card gd19\"><p style=\"font-size:1.16rem\">'+T(HONRA[1])+'</p><small style=\"display:block;margin-top:10px;color:#F7D793;font-weight:700\">'+T(HONRA[2])+'</small></div>'}\nvar FALA4=[HONRA[0],FALA[1],"
+ ],
+ [
+  "+mentor(FALA4[j]);if(!avisou){avisou=true;h+=j===0?NEM.replace(' Às vezes o outro ainda se defende.',''):NEM}return h}",
+  "+mentor(FALA4[j]);if(j===0)return h+honra();if(!avisou){avisou=true;h+=NEM}return h}"
+ ],
+ [
+  "(s.querySelector('.mb')||s).scrollIntoView({behavior:'smooth',block:'nearest'})}]])}",
+  "if(j===0)s.scrollIntoView({behavior:'smooth',block:'start'});else (s.querySelector('.mb')||s).scrollIntoView({behavior:'smooth',block:'nearest'})}]])}"
+ ]
+]

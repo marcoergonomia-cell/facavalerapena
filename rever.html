@@ -11,12 +11,12 @@
 /* Página de revisão: abre o mesmo app com os 40 dias liberados.
    Tudo o que se responde aqui fica numa gaveta própria ('revisao-dados'); as chaves 'fvp-' reais do celular só são lidas, nunca gravadas. */
 (function(){
- function gaveta(mem){
+ function gaveta(mem,papel){
   var real=window.localStorage,G='revisao-dados',d={};
   try{d=JSON.parse(real.getItem(G)||'{}')||{}}catch(e){}
   ['fvp-nome','fvp-nome-ok','fvp-papel','fvp-papel-ok','fvp-conjuge','fvp-estacao','fvp-tema'].forEach(function(k){
    try{var v=real.getItem(k);if(v!==null&&!(k in d))d[k]=v}catch(e){}});
-  d['fvp-trilha']='cas';
+  d['fvp-trilha']='cas';if(papel){d['fvp-papel']=papel;d['fvp-papel-ok']='1';delete d['fvp-conjuge']}
   d['fvp-feitos']=JSON.stringify(Array.from({length:40},function(_,i){return i+1}));
   Object.keys(d).forEach(function(k){if(/^fvp-chave\d-vista$/.test(k)||k==='fvp-acender')delete d[k]});
   var s={};Object.keys(d).forEach(function(k){s[k]=d[k]});
@@ -85,17 +85,20 @@
     var x=seg||bs[Math.floor(igual/6)%(bs.length||1)];if(x)x.click();else (r.querySelector('.bre.chama')||r).click();
    },50)},300)});
  }
- var id=new URLSearchParams(location.search).get('p');
+ var AJ=[],id=new URLSearchParams(location.search).get('p');
  function abreApp(P){
  fetch('index.html',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){
-  var f='<script>('+gaveta.toString()+')('+(P?1:0)+')<\/script>';
+  var f='<script>('+gaveta.toString()+')('+(P?1:0)+','+JSON.stringify(P&&P.papel||'')+')<\/script>';
+  if(P)AJ.forEach(function(x){if(h.split(x[0]).length===2)h=h.replace(x[0],function(){return x[1]})});
   h=h.replace(/<link rel="manifest"[^>]*>/,'').replace('<head>',function(){return '<head><meta name="robots" content="noindex">'+f});
   var z=h.lastIndexOf('</body>');h=h.slice(0,z)+'<script>('+(P?ponto:abre).toString()+')('+(P?JSON.stringify(P).replace(/</g,'\\u003c'):'')+')<\/script>'+h.slice(z);
   document.open();document.write(h);document.close();
  }).catch(function(){document.body.textContent='Não consegui abrir agora. Confira a internet e abra o link de novo.'});
  }
  if(!id)return abreApp();
- var j=document.createElement('script');j.src='revisao-pontos.js';j.onload=function(){abreApp(REVISAO.filter(function(x){return x.id===id})[0])};j.onerror=function(){abreApp()};document.head.appendChild(j);
+ /* ajustes que o Marco ainda está vendo: só entram pela lista de revisão, nunca no app */
+ fetch('revisao-ajustes.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():[]}).catch(function(){return []}).then(function(x){AJ=x;
+ var j=document.createElement('script');j.src='revisao-pontos.js';j.onload=function(){abreApp(REVISAO.filter(function(x){return x.id===id})[0])};j.onerror=function(){abreApp()};document.head.appendChild(j);});
 })();
 </script>
 </body>

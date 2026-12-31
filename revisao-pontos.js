@@ -1,7 +1,8 @@
 /* Pontos da revisão final. id: {d: dia, nome, faz, olha, passo: tela do dia (1 a 20), ate: texto da tela em que a cena espera, prefere: resposta a tocar no caminho} */
 window.REVISAO=[
  {id:'d1',d:1,nome:'Andar juntos',faz:'Escolha sempre a resposta que afasta o casal.',olha:'Eles soltam as mãos e a estrada se divide sem travar nem piscar?',passo:2},
- {id:'d19',d:19,nome:'A conversa no sítio',faz:'Deixe a história correr sozinha até Jesus com a samaritana.',olha:'Dá tempo de ler cada fala? O balão sai da boca de quem fala?',passo:1},
+ {id:'d19',d:19,nome:'A conversa no sítio',faz:'Toque na cena para acelerar: cada toque leva à próxima fala. Escolha a primeira resposta para ver a fala nova do Mentor.',olha:'O toque responde bem, desde a abertura do sítio? A fala do Mentor ficou no ponto?',passo:1},
+ {id:'d19e',d:19,papel:'esposa',nome:'A mesma conversa, para a esposa',faz:'Agora é ela quem ouve sobre a dívida. Escolha a primeira resposta.',olha:'A fala do Mentor e o versículo servem bem para ela?',passo:1},
  {id:'d29',d:29,nome:'O filme da rotina',faz:'Escolha uma resposta e o filme começa.',olha:'O ritmo está bom? Dá tempo de ler e sentir cada cena?',ate:'Como é o dia na casa de vocês',para:1},
  {id:'d31',d:31,nome:'O mar',faz:'Vá tocando em Continuar.',olha:'A água se mexe de forma natural, sem travar?',mares:1},
  {id:'d35',d:35,nome:'Bata nesta parede',faz:'Bata na parede com o dedo.',olha:'O pedaço solto cai de forma natural, sem travar?',ate:'Ame-a como o Senhor ama'},
