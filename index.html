@@ -3053,7 +3053,7 @@ var Q=[
 [N,'n','Tudo bem. Quase ninguém para e conversa sobre como reage quando aperta. Perceber já é um passo.'],
 ['Um segura mais, e o outro não percebe o quanto.',1,'Pense numa mudança de móveis: se só um segura o sofá, ele cansa e o sofá arrasta. Quando o peso fica de um lado só, o caminho vai se dividindo sem ninguém ter decidido isso.']]},
 {q:'Quando o assunto é o futuro, como os planos aparecem entre vocês?',nv:['🧾','contas e rotina'],o:[
-['Falamos dos sonhos, mas nunca planejamos juntos.',2,'O sonho já é dos dois, e isso é bom. Mas sonho sem passo é como mapa guardado na gaveta: mostra o lugar, e ninguém sai do lugar.'],
+['Falamos dos sonhos, mas nunca planejamos juntos.',2,'Falar dos sonhos é bom. Mas, sem planejar juntos, cada um pode estar imaginando um futuro diferente. Escolham um sonho só e conversem: qual é o primeiro passo que nós dois podemos dar?'],
 [N,'n','Tudo bem. Eu sei que a correria muitas vezes não deixa espaço para olhar adiante. Esse espaço pode começar hoje.'],
 ['Um sonha e decide, o outro acompanha.',1,'Acompanhar não é o mesmo que construir junto. No casamento, os dois precisam ter voz no caminho.'],
 ['Sonhamos e já damos passos juntos.',3,'Isso é o que eu chamo de andar juntos de verdade: o mesmo destino e os passos dados lado a lado.'],
@@ -3215,24 +3215,30 @@ function qHTML(){var k=S.i;
 function pick(b){var k=S.i,j=+b.dataset.j,w=document.getElementById('ajb');b.parentNode.querySelectorAll('.dyo').forEach(function(x){x.classList.remove('dysel')});b.classList.add('dysel');S.a[k]=j;sv();
  var fala,bt;
  if(k<3){var o=Q[k].o[j];setScene(o[1],Q[k].nv,CAPL[o[1]]);fala=o[2];bt=k<2?'Próxima pergunta':'Última pergunta'}
- else{fala=SF[j];bt='Ver o retrato de hoje';setScene(SL[j],null,SCAP[j].replace('acompanhado',g('acompanhado','acompanhada')))}
+ else{fala=SF[j].replace('Sentir-se acompanhado','Sentir-se '+g('acompanhado','acompanhada'));bt='Ver o retrato de hoje';setScene(SL[j],null,SCAP[j].replace('acompanhado',g('acompanhado','acompanhada')))}
  w.querySelector('.ajr').innerHTML='<div class="card mb" style="margin-top:14px"><div class="steplabel">Mentor</div><p style="margin:4px 0 0;line-height:1.55">'+e(fala)+'</p></div><button class="btn" type="button" onclick="AJ.nx()" style="width:100%;margin-top:12px">'+bt+'</button>';
- fvpVer(w.closest('.dyn').querySelector('.ajsc'),w.querySelector('.ajr .btn'),3700)}
+ fvpVer(w.closest('.dyn').querySelector('.ajsc'),w.querySelector('.ajr .btn'),est()===3?5000:3700)}
 function top(){setTimeout(function(){var b=document.getElementById('ajb');if(b)b.scrollIntoView({behavior:'smooth',block:'start'})},60)}
 function nx(){var w=document.getElementById('ajb');var it=w.closest('.dyn').querySelector('.ajintro');if(it)it.remove();
  if(S.i<3){S.i++;sv();w.innerHTML=qHTML();chips();if(S.i===3){var r=retr();setScene([0,2,3][r],null,'Agora, olhe para dentro.')}else setScene(3,Q[S.i].nv,'A vida segue, e chega outra nuvem.');top();return}
- S.done=true;sv();w.innerHTML=doneHTML();chips();final();en();setTimeout(function(){w.closest('.dyn').querySelector('.ajsc').scrollIntoView({behavior:'smooth',block:'start'})},60)}
+ S.done=true;sv();w.innerHTML=doneHTML();chips();final();en();desce();setTimeout(function(){w.closest('.dyn').querySelector('.ajsc').scrollIntoView({behavior:'smooth',block:'start'})},60)}
 var RT=[
- {t:'Hoje, cada um está na sua rota.',u:'Não foi assim que Deus pensou. A unidade é para andar juntos.',m:'Ver isso com honestidade já é o primeiro passo de volta. Uma coisa que eu aprendi: ninguém se afasta de propósito. A rotina vai puxando aos poucos. E o caminho de volta também começa pequeno, com um passo dado ao lado do outro.',v:'“Se um cair, o amigo pode ajudá-lo a levantar-se. Mas pobre do homem que cai e não tem quem o ajude!” Eclesiastes 4.10 (NVI). Um sábio de Israel observava a vida e via o peso de quem caminha só. Vocês não precisam recomeçar sozinhos.'},
+ {t:'Hoje, cada um está na sua rota.',u:'Não foi assim que Deus pensou. A unidade é para andar juntos.',m:'O casamento não se perde apenas nas grandes quedas, mas também nas pequenas distâncias que deixamos de perceber. Uma coisa que eu aprendi: ninguém se afasta de propósito. A rotina vai puxando aos poucos.',v:'“Se uma casa estiver dividida contra si mesma, também não poderá subsistir.” Marcos 3.25 (NVI). Líderes religiosos acusavam Jesus de expulsar demônios com a força do próprio mal. Ele respondeu que nada dividido por dentro fica de pé.',m2:['Jesus usou a casa como exemplo porque todo mundo entende: dividida, ela não fica de pé.','Unidade não é pensar igual. É lembrar que vocês estão do mesmo lado.','É ela que sustenta a casa quando o dinheiro aperta, o cansaço chega e vocês discordam.','Vocês não precisam resolver tudo hoje. Comecem voltando para o mesmo lado.']},
  {t:'Perto, aprendendo a voltar.',u:'A unidade é para andar juntos, e ainda dá para acertar o passo.',m:'Vocês ainda se encontram no caminho, e isso é real. Existem momentos de distância, mas também existe volta. O próximo passo, eu diria, é perceber mais cedo quando a rotina começa a puxar cada um para um lado.',v:'“É melhor ter companhia do que estar sozinho, porque maior é a recompensa do trabalho de duas pessoas.” Eclesiastes 4.9 (NVI). O sábio viu muita gente se esforçar sozinha e sem descanso. A conclusão dele é simples: a dois, o esforço rende mais.'},
  {t:'Lado a lado.',m:'Que bonito ver isso! Mesmo com a rotina puxando, vocês caminham juntos. E eu digo sempre: isso não acontece por acaso. É uma escolha feita todos os dias. Reconheça o que vocês já construíram e proteja. Não deixe a correria roubar esse jeito de caminhar.',v:'“Um homem sozinho pode ser vencido, mas dois conseguem defender-se. Um cordão de três dobras não se rompe com facilidade.” Eclesiastes 4.12 (NVI). Na época, cordas eram feitas trançando fios. Muitos leem a terceira dobra como Deus no centro do casal: é Ele quem segura o que vocês já trançaram.'}];
 function final(){var r=retr();setScene([0,2,3][r],null,r===2?'O caminho de vocês está iluminado.':tit(r),r===2)}
 /* o retrato: a frase já está na foto; aqui vêm a palavra da unidade, uma fala do Mentor e o versículo */
 function doneHTML(){var r=retr(),R=RT[r],v=R.v.match(/^(“[^”]+”) (.*?\(NVI\))\. (.*)$/);
  return (r===2?'<div class="ajcel">🎉 Vocês caminham juntos</div>':'')+(R.u?'<p class="ajun">'+R.u+'</p>':'')+'<p style="margin:10px 0 0;line-height:1.5;color:var(--soft)">Isso não é nota. É um retrato de hoje, e retrato muda.</p>'+
- '<div class="card mb" style="margin-top:12px"><div class="steplabel">Mentor</div><p style="margin:4px 0 0;line-height:1.55">'+e(nota()+R.m)+'</p></div>'+
+ '<div class="card mb" id="ajm1" style="margin-top:12px"><div class="steplabel">Mentor</div><p style="margin:4px 0 0;line-height:1.55">'+e(nota()+R.m)+'</p></div>'+
  '<div class="ajvs"><p>'+v[1]+'</p><b>'+v[2]+'</b><small>'+v[3]+'</small></div>'+
+ (R.m2?'<div class="card mb" id="ajm2" data-depois="ajm1" style="margin-top:18px"><div class="steplabel">Mentor</div>'+R.m2.map(function(t){return '<p style="margin:4px 0 0;line-height:1.55">'+e(t)+'</p>'}).join('')+'</div>':'')+
  '<button class="btn ghost" type="button" onclick="AJ.redo()" style="width:100%;margin-top:14px">Responder de novo</button>'}
+/* a primeira fala terminou: depois do tempo de ler, a tela desce sozinha até o versículo e a segunda fala */
+function desce(){var a=document.getElementById('ajm1'),b=document.getElementById('ajm2');if(!b)return;var t=0,y=null;(function q(){if(!a.isConnected)return;
+ var fim=a.dataset.mbr&&!a.classList.contains('mbtyping'),r=a.getBoundingClientRect().top;if(b.classList.contains('mbtyping')||b.classList.contains('mbrev'))return;
+ if(!fim||!MBV.avista(a)||(y!==null&&Math.abs(r-y)>4))t=0;else t+=250;y=r;
+ if(t>=5500){a.nextElementSibling.style.scrollMarginTop='12px';a.nextElementSibling.scrollIntoView({behavior:'smooth',block:'start'});return}setTimeout(q,250)})()}
 function nota(){var f=S.a[3];if(f==null)return '';var r=retr(),se=SENT()[f].toLowerCase(),t='';
  if(SL[f]===3&&r<2)t='Você marcou que se sente '+se+'. Isso é um bom sinal: mesmo com a rotina puxando, existe uma ligação entre vocês. É dela que nasce o caminho de volta.';
  else if(SL[f]<3&&r===2)t='Você marcou que se sente '+se+'. Mesmo caminhando juntos, isso merece ser dito. Conte na caminhada de hoje.';
@@ -5934,7 +5940,9 @@ function run(el){el.dataset.mbr='1';if(RO)RO.observe(el);var ps=simple(el);if(!p
   after(k,now?0:d)}
  function after(k,d){if(k===P.length-1){if(d===0)end();else tm.push(setTimeout(end,d+300));return}
   if(d===0)wait();else tm.push(setTimeout(wait,d+150))}
- function wait(){writing=false;el.classList.add('mbwait');seta.classList.toggle('mbtxt',!TOCOU)}
+ function wait(){writing=false;el.classList.add('mbwait');seta.classList.toggle('mbtxt',!TOCOU);sozinha()}
+ /* 31/12 (Marco): quem não percebe o toque não perde a fala. O tempo segue o tamanho do texto e só conta com o balão à vista; depois do primeiro toque, a fala espera a pessoa */
+ function sozinha(){if(TOCOU)return;var falta=folga(P[i]);(function q(){tm.push(setTimeout(function(){if(TOCOU||!el.isConnected)return;if(avista(el))falta-=250;if(falta>0)q();else next()},250))})()}
  function next(){clr();el.classList.remove('mbwait');box.classList.add('out');tm.push(setTimeout(function(){show(i+1)},400))}
  function fill(){clr();writing=false;box.classList.remove('out');[].forEach.call(box.querySelectorAll('.mbs'),function(s){s.classList.add('on')});
   if(i===P.length-1){end();return}wait()}
@@ -5946,11 +5954,14 @@ function run(el){el.dataset.mbr='1';if(RO)RO.observe(el);var ps=simple(el);if(!p
  function step(){var t=Date.now();if(t-LAST<250)return true;if(!el.classList.contains('mbtyping'))return false;LAST=t;TOCOU=1;
   if(box.classList.contains('out'))return true;if(writing){fill();return true}if(i<P.length-1){next();return true}return false}
  el._mbstep=step;
- if(DONE[key]){show(P.length-1,true)}else{el.classList.add('mbtyping');show(0)}
+ if(DONE[key]){show(P.length-1,true)}else if(el.dataset.depois){var vz=0;(function q(){if(!el.isConnected)return;var a=document.getElementById(el.dataset.depois);if(avista(el)&&!(a&&a.classList.contains('mbtyping')&&avista(a)))vz++;else vz=0;if(vz>5){el.classList.add('mbtyping');show(0)}else setTimeout(q,200)})()}else{el.classList.add('mbtyping');show(0)}
  draw(el)}
 document.addEventListener('click',function(e){var t=e.target;if(!t||!t.closest||t.closest('button,a,input,textarea,select,label,summary,details,.mb,#topbar,#tabs,[contenteditable]'))return;
  var b=[].slice.call(document.querySelectorAll('.mb.mbtyping')).filter(function(x){if(!x.offsetParent||!x._mbstep)return false;var r=x.getBoundingClientRect();return r.bottom>0&&r.top<innerHeight});
  if(b.length)b[0]._mbstep()});
+function folga(t){return Math.max(4500,2200+320*t.split(' ').length)}
+function avista(el){if(document.hidden)return false;var r=el.getBoundingClientRect(),x=r.left+r.width/2;return [.2,.5,.85].every(function(f){var a=document.elementFromPoint(x,r.top+r.height*f);return !!a&&el.contains(a)})}
+window.MBV={avista:avista,folga:folga};
 function scan(){[].forEach.call(document.querySelectorAll('.mb'),function(el){if(el.dataset.mbr||!vis(el))return;run(el)})}
 var q=0;new MutationObserver(function(){if(q)return;q=setTimeout(function(){q=0;scan()},40)}).observe(document.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:['hidden']});
 setTimeout(scan,250)})();

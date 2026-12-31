@@ -106,6 +106,11 @@ Nome da chave não muda sem o Marco decidir (ex.: chave 3 é Entrega, não "Parc
   - Dia nunca aberto e sem internet: aviso com a cara do app (sw.js, feito pelo montar_site.py).
   - Código em prototipo/previa-correcoes-30-12/ (fix3.py), depois do escuro.py e da casa do Dia 21.
 - **Tela "Sobre o Mentor" (31/12/2026, escolha do Marco):** foto da família, os três abraçados, entre o título e o nome (`mentor-foto.jpg`). O texto não mudou. Código em prototipo/previa-foto-mentor/app.py, último passo do build.sh.
+- **Dia 1, quatro ajustes (31/12/2026, ok do Marco: "Pode").** Vale sobre o que está acima.
+  - "Cada um na sua rota": cada um segue bem adiante na própria estrada, menor, com o campo entre os dois (feito a partir do 3º vídeo dele).
+  - Resultado "cada um está na sua rota": Marcos 3.25 no lugar de Eclesiastes 4.10, entre duas falas do Mentor. Ficam as frases dele: "O casamento não se perde apenas nas grandes quedas, mas também nas pequenas distâncias que deixamos de perceber" e "ninguém se afasta de propósito. A rotina vai puxando aos poucos". Os outros dois resultados não mudaram.
+  - Resposta do Mentor a "Falamos dos sonhos, mas nunca planejamos juntos" reescrita: a fala precisa combinar com a opção marcada.
+  - Código em prototipo/previa-ajustes-dia1-31-12/ (app.py, último passo do build.sh; vídeos em video/).
 - Alertas: Ef 4.29 é do Pilar 4 · toque no P5 = carinho do dia a dia (sexualidade = P6) · Emaús (Lc 24) guardado para o Pilar 8.
 
 ## 8. Já recusado (não propor de novo)
@@ -114,7 +119,7 @@ Caligrafia/letra cursiva e assinatura · balão do Mentor verde-escuro, quadrado
 ## 9. Design
 - Botões e bordas sempre **verde-escuro #1F4E4A** (nunca ouro). A estação muda só o fundo.
 - Títulos e destaques em **terracota #A9573F**, com filete lateral. Dourado metálico só em frase grande; rótulos pequenos #E8AE4C.
-- **Fala do Mentor**: balão no desenho do ícone de mensagem, só contorno terracota grosso, fundo creme, letra preta, "Mentor" no topo; escreve e apaga por partes; toque acelera; Continuar nunca bloqueado. Versículo em tela própria.
+- **Fala do Mentor**: balão no desenho do ícone de mensagem, só contorno terracota grosso, fundo creme, letra preta, "Mentor" no topo; escreve e apaga por partes; toque acelera; quem não toca vê a fala passar sozinha, com tempo de ler e só com o balão à vista; depois do primeiro toque, a fala espera a pessoa; a última parte fica (31/12). Continuar nunca bloqueado. Versículo em tela própria.
 - Tela preta para frase forte de fecho (sem tela extra repetindo depois). Design sóbrio.
 - **Visual escuro opcional** (25/12/2026, aprovado pelo Marco): o app abre sempre no creme; o botão de lua e sol na tela inicial troca. No escuro, fundo marrom quente e **amarelo #E8AE4C no lugar da terracota** (títulos, destaques, balão do Mentor). Toda tela nova usa as variáveis de cor do app, sem cor fixa, e é conferida nos dois visuais. Código em prototipo/previa-escuro/escuro.py, no fim do build.sh (depois dele vêm só a casa do Dia 21, as correções de 30/12 e o cartão de instalar).
 - Seta de voltar sempre leva a Minha jornada; o dia recomeça da 1ª tela.
