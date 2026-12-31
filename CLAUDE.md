@@ -119,6 +119,11 @@ Nome da chave não muda sem o Marco decidir (ex.: chave 3 é Entrega, não "Parc
   - D2: quem decide junto e quem evita o assunto ouvem outro trecho no meio da fala (textos aprovados em 31/12); nas outras respostas, o texto do Marco continua inteiro.
   - D19: cada toque leva à próxima fala; "Agora não!" termina na varanda, ao anoitecer, com a cadeira vazia. O filme do D29 fica como está (31/12).
   - Código em prototipo/previa-toque-31-12/ e prototipo/previa-coerencia-31-12/ (app.py, os dois últimos passos do build.sh; `app.py paginas` ajusta os Pilares 6 a 8 antes dos gen.py deles).
+- **Dia 40, a casa protegida (31/12/2026, ok do Marco: "Pode publicar").** Vale sobre o filme final do Pilar 8.
+  - Depois do portão: chuva e CRISTO aceso na base (Mt 7.25) → oito anjos descem, cada um com a pedra de uma chave (Unidade a Propósito), que entra no muro, e ficam de guarda (Sl 34.7; Ne 4.9) → a festa de antes (Ne 12.43) → Sl 127.1 → "Faça valer a pena". As cinco pedras do Pilar 8 continuam no muro.
+  - Anjos: linho, cinto de ouro e rosto de luz (Ap 15.6; 10.1; Dn 10.5-6). Sem asas, auréola nem raios. Quem guarda é Deus; os anjos servem a ele; a parte do casal é orar e vigiar. Nunca dizer que a força está no muro.
+  - Quem está em momento difícil vê a chuva e os anjos, sem a festa cheia.
+  - Código em prototipo/previa-dia40-casa-protegida/ (LEIA.md) e já em prototipo/previa-pilar8-novo/.
 - Alertas: Ef 4.29 é do Pilar 4 · toque no P5 = carinho do dia a dia (sexualidade = P6) · Emaús (Lc 24) guardado para o Pilar 8.
 
 ## 8. Já recusado (não propor de novo)

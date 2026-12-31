@@ -15,7 +15,7 @@ window.REVISAO=[
  {id:'d37',d:37,nome:'Puxar a cadeira',faz:'Escolha uma resposta, siga a conversa e toque em "Puxar a cadeira".',olha:'O casal se aproxima de forma natural?',ate:'O que hoje pesa só para um de vocês',para:1},
  {id:'d38',d:38,nome:'O celular às 22h',faz:'Espere a mensagem chegar e toque em "Não continuar".',olha:'O celular vira de forma natural?',ate:'Limite é o que nós dois combinamos'},
  {id:'d39',d:39,nome:'Segurar a pedra',faz:'Escolha uma promessa e para quando. Depois, segure o dedo na pedra até a brecha fechar.',olha:'A pedra obedece ao dedo e a massa fecha tudo?',ate:'Neemias não esperou a brecha crescer'},
- {id:'d40',d:40,nome:'Fechar o portão',faz:'Toque em "Eu não desço". Depois, feche o portão com o dedo.',olha:'O portão acompanha o dedo? A festa aparece bem?',ate:'Eu não desço',para:1},
+ {id:'d40b',d:40,nome:'O portão e a casa protegida',faz:'Toque em "Eu não desço" e feche o portão com o dedo. Depois vêm a chuva, os anjos com as pedras e a festa. Um toque adianta a cena.',olha:'O portão acompanha o dedo? Os anjos descem de forma natural?',ate:'Eu não desço',para:1},
  {id:'mic',nome:'Microfone',faz:'Toque no microfone, permita o uso e fale uma frase.',olha:'O que você falou aparece escrito?',diario:1},
  {id:'inst',nome:'Instalar o app',fora:'./',faz:'Desça até o fim da tela que abrir e toque em "Instalar o app no celular".',olha:'O ícone da folha aparece na tela do seu celular?'}
 ];
