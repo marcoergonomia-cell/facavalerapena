@@ -124,6 +124,12 @@ Nome da chave não muda sem o Marco decidir (ex.: chave 3 é Entrega, não "Parc
   - Anjos: linho, cinto de ouro e rosto de luz (Ap 15.6; 10.1; Dn 10.5-6). Sem asas, auréola nem raios. Quem guarda é Deus; os anjos servem a ele; a parte do casal é orar e vigiar. Nunca dizer que a força está no muro.
   - Quem está em momento difícil vê a chuva e os anjos, sem a festa cheia.
   - Código em prototipo/previa-dia40-casa-protegida/ (LEIA.md) e já em prototipo/previa-pilar8-novo/.
+- **Dia 40, as vozes, a pedra e a oração (31/12/2026, 20h24, ok do Marco: "Pode publicar").** Vale sobre as linhas acima.
+  - O casal fica atrás do muro com a pedra PERSEVERANÇA na mão enquanto a multidão grita seis frases (textos dele, faladas por computador, provisórias). Só o "Aceita!" ecoa. A pedra entra no muro depois do "Eu não desço"; depois o portão fecha, vem o silêncio, e o casal responde em voz alta: "Estou fazendo uma grande obra e não posso parar agora." Quem faz só vê e ouve uma pessoa, marido ou esposa.
+  - A fala sobre violência ou abuso ("proteger-se não é desistir") vem ANTES das vozes e não sai, a pedido do texto dele. O cônjuge nunca é a voz.
+  - Oração antes dos anjos: "Senhor, entra na nossa casa" → "Orar" → uma frase por pilar, e a cada frase desce um anjo. Nada explicado e sem opção "Agora não". Texto próprio para quem faz só e para quem está em momento difícil.
+  - Som de chuva e das vozes com botão de desligar. No Dia 40 não há mais o tijolo em branco do Dia 39.
+  - Falta: foto do casal orando (a de agora é provisória) e, se ele quiser, vozes de pessoas reais.
 - Alertas: Ef 4.29 é do Pilar 4 · toque no P5 = carinho do dia a dia (sexualidade = P6) · Emaús (Lc 24) guardado para o Pilar 8.
 
 ## 8. Já recusado (não propor de novo)
