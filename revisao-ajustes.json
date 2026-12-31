@@ -54,5 +54,25 @@
  [
   "vistas[j]=1;if(j<3)ult=j;",
   "vistas[j]=1;if(j<3)ult=j;if(j===1)['vai','varanda-tarde','varanda-noite','vazia'].forEach(function(n){(new Image()).src=IM25.U(nome(n)+'.jpg')});"
+ ],
+ [
+  "function habito(b){",
+  "/* ENCONTRA (31/12, Marco: \"Não ficou coerente\"): a fala combina com o que a pessoa marcou. Três boas = celebra e protege; misturado = mostra as duas coisas; três difíceis = a fala dele */\nvar tipo='',RUIM=['acusação','julgamento','cobrança'],BOM=['compreensão','acolhimento','disposição para encontrar uma solução'];\nfunction lista(a){return a.length>1?a.slice(0,-1).join(', ')+' e '+a[a.length-1]:a[0]}\nfunction encontra(){var r=RUIM.filter(function(x,k){return esc[k]===0}),g=BOM.filter(function(x,k){return esc[k]===1});\n if(!r.length)return ['Que bom. Quando {sua esposa|seu marido} erra, encontra em você alguém que ajuda a levantar. Foi o que Jesus fez com aquela mulher: falou a verdade, não a humilhou e não foi embora.','Compreender não é fingir que nada aconteceu. É tratar do erro sem deixar {sua esposa sozinha|seu marido sozinho} com esse peso.'];\n if(!g.length)return TALVEZ;\n return ['{Sua esposa|Seu marido} encontra em você '+lista(g)+'. Mas encontra também '+lista(r)+'.','Você pode falar do erro e pedir explicações. Só cuide da ordem: primeiro {ela|ele} percebe que você quer ajudar; depois, vocês tratam do que aconteceu.']}\nfunction habito(b){"
+ ],
+ [
+  "var novo=hab===null;hab=esc[0]===0||esc[1]===0?0:esc[2]===0?1:2;if(!novo)return;",
+  "var t=esc.join();hab=esc[0]===0||esc[1]===0?0:esc[2]===0?1:2;if(t===tipo)return;tipo=t;"
+ ],
+ [
+  "$('p19r').innerHTML=mentor(TALVEZ)+'<p class=\"conta19\">Você é alguém com quem seu cônjuge pode contar até nos dias mais difíceis?</p>",
+  "$('p19r').innerHTML=mentor(encontra())+'<p class=\"conta19\">'+(hab===2?'Continue sendo alguém com quem seu cônjuge pode contar até nos dias mais difíceis.':'Você é alguém com quem seu cônjuge pode contar até nos dias mais difíceis?')+'</p>"
+ ],
+ [
+  "(curto?FECHO:CENTRAL)",
+  "(curto?(hab===2?'Quem erra já carrega um peso. Continue sendo alguém que ajuda a encontrar um caminho.':FECHO):CENTRAL)"
+ ],
+ [
+  "if(curto){hab=null;esc=[];",
+  "if(curto){hab=null;esc=[];tipo='';"
  ]
 ]
