@@ -116,6 +116,7 @@ Nome da chave não muda sem o Marco decidir (ex.: chave 3 é Entrega, não "Parc
   - Medida dele: curto quando a resposta é simples, mais longo só quando pesa. "Não quero que enfraqueça o app, quero agregar": o que já está bom não muda.
   - Citação nasce da vida da pessoa: primeiro o peso, depois a citação apresentada, depois a Bíblia e um passo. Novas: Martin Luther King Jr. ("Se não pode andar, rasteje…", D10), David Starr Jordan (D7), Bonhoeffer (D11, ouvir; D32, graça barata, só a ideia), C. S. Lewis sobre o perdão e o sino de Corrie ten Boom (D33). Não repetir.
   - D32 e D33: quem foi ferido(a) tem fala e passo próprios. D34: cada lugar perdido tem um passo. D37: cada resposta tem o seu tijolo.
+  - D2: quem decide junto e quem evita o assunto ouvem outro trecho no meio da fala (textos aprovados em 31/12); nas outras respostas, o texto do Marco continua inteiro.
   - D19: cada toque leva à próxima fala; "Agora não!" termina na varanda, ao anoitecer, com a cadeira vazia. O filme do D29 fica como está (31/12).
   - Código em prototipo/previa-toque-31-12/ e prototipo/previa-coerencia-31-12/ (app.py, os dois últimos passos do build.sh; `app.py paginas` ajusta os Pilares 6 a 8 antes dos gen.py deles).
 - Alertas: Ef 4.29 é do Pilar 4 · toque no P5 = carinho do dia a dia (sexualidade = P6) · Emaús (Lc 24) guardado para o Pilar 8.
