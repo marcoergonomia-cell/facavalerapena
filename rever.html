@@ -11,7 +11,7 @@
 /* Página de revisão: abre o mesmo app com os 40 dias liberados.
    Tudo o que se responde aqui fica numa gaveta própria ('revisao-dados'); as chaves 'fvp-' reais do celular só são lidas, nunca gravadas. */
 (function(){
- function gaveta(){
+ function gaveta(mem){
   var real=window.localStorage,G='revisao-dados',d={};
   try{d=JSON.parse(real.getItem(G)||'{}')||{}}catch(e){}
   ['fvp-nome','fvp-nome-ok','fvp-papel','fvp-papel-ok','fvp-conjuge','fvp-estacao','fvp-tema'].forEach(function(k){
@@ -20,7 +20,7 @@
   d['fvp-feitos']=JSON.stringify(Array.from({length:40},function(_,i){return i+1}));
   Object.keys(d).forEach(function(k){if(/^fvp-chave\d-vista$/.test(k)||k==='fvp-acender')delete d[k]});
   var s={};Object.keys(d).forEach(function(k){s[k]=d[k]});
-  function salva(){try{real.setItem(G,JSON.stringify(s))}catch(e){}}
+  function salva(){if(!mem)try{real.setItem(G,JSON.stringify(s))}catch(e){}}
   function m(n,o){o.enumerable=false;o.configurable=true;Object.defineProperty(s,n,o)}
   var tem=function(k){return Object.prototype.propertyIsEnumerable.call(s,k)};
   m('getItem',{value:function(k){k=String(k);return tem(k)?s[k]:null}});
@@ -39,12 +39,63 @@
    var c=document.createElement('div');c.hidden=true;c.innerHTML='<button '+abreDia(d)+'></button>';
    document.body.appendChild(c);c.firstChild.click();c.remove()},300)});
  }
+ /* rever.html?p=d37 leva direto à cena da lista de revisão (revisar.html). Um cartão diz o que olhar enquanto o caminho até a cena é feito por baixo;
+    a cena só começa no toque, e nada do que se responde nesse modo fica guardado. A seta do app e o botão "Lista" voltam para a lista. */
+ function ponto(P){
+  var LISTA=new URL('revisar.html#'+P.id,location.href).href,v=document.createElement('div'),pronto=false,quer=false,fim=null;
+  function el(t,tx,css){var e=document.createElement(t);e.textContent=tx;e.style.cssText=css;v.appendChild(e);return e}
+  v.setAttribute('role','dialog');v.style.cssText='position:fixed;inset:0;z-index:2147483600;background:#FAF0E2;color:#1E2E2A;display:flex;flex-direction:column;justify-content:center;padding:26px;box-sizing:border-box;font:18px/1.5 "Nunito Sans",system-ui,sans-serif';
+  el('small',P.d?'Dia '+P.d:'No app','font-size:.95rem;font-weight:700;color:#5E625A');
+  el('h1',P.nome,'font:400 1.9rem/1.2 "Young Serif",Georgia,serif;color:#A9573F;margin:2px 0 18px');
+  el('b','Faça assim','');el('p',P.faz,'margin:2px 0 14px');el('b','Repare','');el('p',P.olha,'margin:2px 0 26px');
+  var b=el('button','Preparando a cena…','min-height:54px;border:0;border-radius:27px;background:#1F4E4A;color:#fff;font:700 1.08rem "Nunito Sans",system-ui,sans-serif;opacity:.6');
+  var c=el('button','Voltar à lista','min-height:48px;margin-top:8px;border:0;background:none;color:#1F4E4A;font:700 1rem "Nunito Sans",system-ui,sans-serif');
+  function lista(){location.href=LISTA}
+  c.onclick=lista;document.body.appendChild(v);
+  function acaba(f,falhou){fim=f;pronto=true;b.textContent=falhou?'Abrir o começo do dia':'Ver a cena';b.style.opacity=1}
+  b.onclick=function(){if(!pronto||quer)return;quer=true;
+   var i=document.createElement('button');i.textContent='‹ Lista';i.setAttribute('aria-label','Voltar à lista de revisão');
+   i.style.cssText='position:fixed;z-index:2147483600;right:8px;top:calc(env(safe-area-inset-top,0px) + 6px);height:38px;padding:0 13px;border:1px solid #ffffff8c;border-radius:19px;background:#1F4E4A;color:#fff;font:700 .95rem "Nunito Sans",system-ui,sans-serif';
+   i.onclick=lista;v.remove();document.body.appendChild(i);
+   var g=window.go;window.go=function(k){if(k==='journey')return lista();return g.apply(this,arguments)};
+   if(fim)fim()};
+  function dia(d){var t=document.createElement('div');t.hidden=true;t.innerHTML='<button '+abreDia(d)+'></button>';document.body.appendChild(t);t.firstChild.click();t.remove()}
+  function vis(e){return e.getClientRects().length>0&&!e.disabled&&getComputedStyle(e).visibility!=='hidden'}
+  addEventListener('load',function(){setTimeout(function(){
+   if(P.diario)return acaba(function(){go('diario');setTimeout(function(){var t=document.getElementById('dvNovo');if(t)t.scrollIntoView({block:'center'})},300)});
+   if(P.passo)return acaba(function(){state.track='cas';state.enc=P.d-1;state.ans={};go('encounter');state.step=P.passo;renderStep()});
+   if(!P.ate&&!P.mares)return acaba(function(){dia(P.d)});
+   dia(P.d);var n=0,w=null,antes=0,ult='',igual=0;
+   var tm=setInterval(function(){
+    var f=[].slice.call(document.querySelectorAll('iframe')).filter(function(x){return /pilar[678]\//.test(x.src)})[0],q=f&&f.contentWindow,D;
+    try{D=q&&q.document}catch(e){}
+    if(!D||D.readyState!=='complete'||!D.querySelector('.ph'))return ++n>400&&(clearInterval(tm),acaba(null,true));
+    if(P.mares){clearInterval(tm);return acaba(function(){D.querySelector('.nav [data-n=mares]').click()})}
+    if(!w){w=q;var st=q.setTimeout;q.setTimeout=function(g,t){var a=[].slice.call(arguments,2);return st.call(q,function(){g.apply(q,a)},(t||0)/(q.__calmo?1:15))}}
+    if(++n>900){clearInterval(tm);q.__calmo=1;return acaba(null,true)}
+    var r=[].slice.call(D.querySelectorAll('main.ph')).filter(function(m){return !m.hidden})[0]||D.querySelector('section.on .ph')||D.body;
+    var tx=r.innerText.replace(/\s+/g,' '),bs=[].slice.call(r.querySelectorAll('button')).filter(vis);
+    function rot(x){return (x.innerText||'').trim()}
+    bs=bs.filter(function(x){return !/^(Voltar|Trocar|Ver de novo|Quero conversar.*|.*WhatsApp.*|.*escrever a minha.*|Escrever a minha)$/i.test(rot(x))&&!x.matches('.fvMicB,[data-volta],.fav')});
+    var seg=bs.filter(function(x){return /^(Continuar|›)$/.test(rot(x))}).pop();
+    if(tx.indexOf(P.ate)>=0&&(P.para||seg)){clearInterval(tm);q.__calmo=1;return acaba(P.para?null:function(){seg.click()})}
+    try{D.getAnimations().forEach(function(z){if(z.effect&&z.effect.getComputedTiming().endTime!==Infinity)z.finish()})}catch(e){}
+    var k=tx+bs.length;if(k===ult)igual++;else{igual=0;ult=k}
+    if(igual%6)return;
+    var x=seg||bs[Math.floor(igual/6)%(bs.length||1)];if(x)x.click();else (r.querySelector('.bre.chama')||r).click();
+   },50)},300)});
+ }
+ var id=new URLSearchParams(location.search).get('p');
+ function abreApp(P){
  fetch('index.html',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){
-  var f='<script>('+gaveta.toString()+')()<\/script>';
+  var f='<script>('+gaveta.toString()+')('+(P?1:0)+')<\/script>';
   h=h.replace(/<link rel="manifest"[^>]*>/,'').replace('<head>',function(){return '<head><meta name="robots" content="noindex">'+f});
-  var z=h.lastIndexOf('</body>');h=h.slice(0,z)+'<script>('+abre.toString()+')()<\/script>'+h.slice(z);
+  var z=h.lastIndexOf('</body>');h=h.slice(0,z)+'<script>('+(P?ponto:abre).toString()+')('+(P?JSON.stringify(P).replace(/</g,'\\u003c'):'')+')<\/script>'+h.slice(z);
   document.open();document.write(h);document.close();
  }).catch(function(){document.body.textContent='Não consegui abrir agora. Confira a internet e abra o link de novo.'});
+ }
+ if(!id)return abreApp();
+ var j=document.createElement('script');j.src='revisao-pontos.js';j.onload=function(){abreApp(REVISAO.filter(function(x){return x.id===id})[0])};j.onerror=function(){abreApp()};document.head.appendChild(j);
 })();
 </script>
 </body>

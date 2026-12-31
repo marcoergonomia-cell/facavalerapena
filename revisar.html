@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Revisão final · Faça Valer a Pena</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap">
+<style>
+body{margin:0;background:#FAF0E2;color:#1E2E2A;font:17px/1.45 "Nunito Sans",system-ui,sans-serif;padding:26px 18px 48px}
+main{max-width:520px;margin:auto}
+h1{font:400 1.9rem/1.2 "Young Serif",Georgia,serif;color:#A9573F;margin:0 0 6px}
+p{margin:0 0 20px}
+a{display:grid;grid-template-columns:3.1rem 1fr auto;gap:12px;align-items:center;min-height:62px;margin:0 0 8px;padding:9px 14px 9px 12px;box-sizing:border-box;border-radius:14px;background:#1F4E4A;color:#fff;text-decoration:none;scroll-margin:40vh}
+a>b{text-align:center;line-height:1.05;font-size:1.35rem}
+a>b small{display:block;font-size:.8rem;font-weight:600}
+a>span{font-weight:700;line-height:1.25}
+a>span small{display:block;font-weight:400;font-size:.92rem;margin-top:2px}
+a>i{font-style:normal;font-size:1.3rem;min-width:1.2rem;text-align:center}
+a.v{background:none;color:#1F4E4A;box-shadow:inset 0 0 0 1.5px #1F4E4A}
+</style>
+</head>
+<body><main><h1>Revisão final</h1><p id="n"></p><nav id="l" aria-label="Cenas para conferir"></nav></main>
+<script src="revisao-pontos.js"></script>
+<script>
+(function(){
+ var K='revisao-vistos',l=document.getElementById('l');
+ function ler(){try{return JSON.parse(localStorage.getItem(K))||[]}catch(e){return []}}
+ function pinta(){var V=ler();l.textContent='';
+  REVISAO.forEach(function(P){var a=document.createElement('a'),b=document.createElement('b'),s=document.createElement('span'),m=document.createElement('small'),i=document.createElement('i'),v=V.indexOf(P.id)>=0;
+   a.href=P.fora||'rever.html?p='+P.id;a.id=P.id;if(v)a.className='v';
+   if(P.d){var d=document.createElement('small');d.textContent='Dia';b.append(d,P.d)}else b.textContent=P.id==='mic'?'🎙️':'📲';
+   m.textContent=P.fora?P.faz+' '+P.olha:P.olha;s.append(P.nome,m);i.textContent=v?'✓':'›';if(v)i.setAttribute('aria-label','já visto');
+   a.append(b,s,i);a.onclick=function(){var x=ler();if(x.indexOf(P.id)<0)x.push(P.id);try{localStorage.setItem(K,JSON.stringify(x))}catch(e){}};l.append(a)});
+  var f=REVISAO.filter(function(P){return V.indexOf(P.id)<0}).length;
+  document.getElementById('n').textContent=f===REVISAO.length?'Toque em uma cena para ir direto a ela. São '+f+'.':f?'Falta'+(f>1?'m ':' ')+f+'. As cenas com ✓ você já abriu.':'Você abriu todas. Pode tocar em qualquer uma para ver de novo.'}
+ pinta();addEventListener('pageshow',pinta);
+ var h=document.getElementById(location.hash.slice(1));if(h)h.scrollIntoView({block:'center'});
+})();
+</script>
+</body>
+</html>
