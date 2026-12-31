@@ -1,5 +1,8 @@
 /* Pontos da revisão final. id: {d: dia, nome, faz, olha, passo: tela do dia (1 a 20), ate: texto da tela em que a cena espera, prefere: resposta a tocar no caminho} */
 window.REVISAO=[
+ {id:'f7',d:7,nome:'O Mentor responde · Dia 7',faz:'Marque três respostas de quem não assume e, na quarta, marque "Em paz".',olha:'A fala do Mentor combina com o que você marcou?',passo:3},
+ {id:'f10',d:10,nome:'O Mentor responde · Dia 10',faz:'Marque respostas de quem se fecha, finge que está tudo bem ou fica em silêncio. Depois, toque em Continuar.',olha:'A frase de Martin Luther King Jr. ficou natural na sua fala?',passo:3},
+ {id:'f33',d:33,nome:'O Mentor responde · Dia 33',faz:'Escolha "Eu fui ferido(a)". Mais adiante, marque "Continua acontecendo" e, no fim, "Já perdoei, e a dor voltou".',olha:'As falas acolhem quem ainda sente a dor?'},
  {id:'d1',d:1,nome:'Andar juntos',faz:'Escolha sempre a resposta que afasta o casal.',olha:'Eles soltam as mãos e a estrada se divide sem travar nem piscar?',passo:2},
  {id:'d19',d:19,nome:'A conversa no sítio',faz:'Toque na cena para acelerar: cada toque leva à próxima fala. Escolha a primeira resposta para ver a fala nova do Mentor.',olha:'O toque responde bem, desde a abertura do sítio? A fala do Mentor ficou no ponto?',passo:1},
  {id:'d19e',d:19,papel:'esposa',nome:'A mesma conversa, para a esposa',faz:'Agora é ela quem ouve sobre a dívida. Escolha a primeira resposta.',olha:'A fala do Mentor e o versículo servem bem para ela?',passo:1},
