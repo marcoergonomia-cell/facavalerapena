@@ -1,7 +1,7 @@
 [
  [
   "/* um toque leva até a próxima mudança que se vê */\nfunction pula(){if(!fila.length||Date.now()-abriu<3500)return;var v=ft().querySelector('.pl19[data-k=chega] video');if(v&&!v.ended&&v.duration)v.currentTime=v.duration-.04;clearTimeout(fila[0].h);while(fila.length&&fila[0][0]===0)fila.shift()[1]();faz()}\n",
-  "/* 31/12 (Marco: \"precisa ter o touch se quiser acelerar\"): cada toque leva direto à próxima fala, sem parar no silêncio entre uma e outra.\n   Só para antes da fala numa cena que se vê sem texto (a corrida). Sem aviso na tela (\"Nao precisa colocar nada\"). */\nfunction pula(){if(!fila.length||Date.now()-abriu<900)return;var v=ft().querySelector('.pl19[data-k=chega] video');if(v&&!v.ended&&v.duration)v.currentTime=v.duration-.04;clearTimeout(fila[0].h);\n var m,f=ft();novo=0;while((m=fila.shift())){andou=0;m[1]();if(novo||ft()!==f||andou&&fila.length&&fila[0][0]>=5000)break}if(ft()===f)prox()}\n"
+  "/* 31/12 (Marco: \"precisa ter o touch se quiser acelerar\"): cada toque leva direto à próxima fala, sem parar no silêncio entre uma e outra.\n   Só para antes da fala numa cena que se vê sem texto (a corrida). Sem aviso na tela (\"Nao precisa colocar nada\"). */\nfunction pula(){if(!fila.length||Date.now()-abriu<250)return;var v=ft().querySelector('.pl19[data-k=chega] video');if(v&&!v.ended&&v.duration)v.currentTime=v.duration-.04;clearTimeout(fila[0].h);\n var m,f=ft();novo=andou=0;while((m=fila.shift())){m[1]();if(novo||ft()!==f||andou&&fila.length&&fila[0][0]>=5000)break}if(ft()!==f)return;/* no toque a imagem troca logo, sem a passagem lenta */var u=f.lastElementChild;while(u&&!u.matches('.pl19'))u=u.previousElementSibling;if(u&&andou)u.style.transitionDuration='.35s';prox()}\n"
  ],
  [
   "function toca(ms){para()",
@@ -34,5 +34,9 @@
  [
   "(s.querySelector('.mb')||s).scrollIntoView({behavior:'smooth',block:'nearest'})}]])}",
   "if(j===0)s.scrollIntoView({behavior:'smooth',block:'start'});else (s.querySelector('.mb')||s).scrollIntoView({behavior:'smooth',block:'nearest'})}]])}"
+ ],
+ [
+  "[1500,function(){conta('Sábado, fim de tarde no sítio.')}]",
+  "[1500,function(){conta('Sábado, fim de tarde no sítio.');novo=0/* um toque na abertura já leva à corrida */}]"
  ]
 ]

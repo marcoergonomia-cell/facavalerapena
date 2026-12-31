@@ -89,15 +89,14 @@
  function abreApp(P){
  fetch('index.html',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(h){
   var f='<script>('+gaveta.toString()+')('+(P?1:0)+','+JSON.stringify(P&&P.papel||'')+')<\/script>';
-  if(P)AJ.forEach(function(x){if(h.split(x[0]).length===2)h=h.replace(x[0],function(){return x[1]})});
+  AJ.forEach(function(x){if(h.split(x[0]).length===2)h=h.replace(x[0],function(){return x[1]})});
   h=h.replace(/<link rel="manifest"[^>]*>/,'').replace('<head>',function(){return '<head><meta name="robots" content="noindex">'+f});
   var z=h.lastIndexOf('</body>');h=h.slice(0,z)+'<script>('+(P?ponto:abre).toString()+')('+(P?JSON.stringify(P).replace(/</g,'\\u003c'):'')+')<\/script>'+h.slice(z);
   document.open();document.write(h);document.close();
  }).catch(function(){document.body.textContent='Não consegui abrir agora. Confira a internet e abra o link de novo.'});
  }
- if(!id)return abreApp();
  /* ajustes que o Marco ainda está vendo: só entram pela lista de revisão, nunca no app */
- fetch('revisao-ajustes.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():[]}).catch(function(){return []}).then(function(x){AJ=x;
+ fetch('revisao-ajustes.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():[]}).catch(function(){return []}).then(function(x){AJ=x;if(!id)return abreApp();
  var j=document.createElement('script');j.src='revisao-pontos.js';j.onload=function(){abreApp(REVISAO.filter(function(x){return x.id===id})[0])};j.onerror=function(){abreApp()};document.head.appendChild(j);});
 })();
 </script>
