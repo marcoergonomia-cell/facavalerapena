@@ -1,6 +1,6 @@
 # Faça Valer a Pena · Guia de como trabalhamos
 
-> Leia tudo antes de propor ou mexer em qualquer coisa. Este guia vale para qualquer conversa nova (Claude ou outra IA) que trabalhe no app. Última atualização: 31/12/2026.
+> Leia tudo antes de propor ou mexer em qualquer coisa. Este guia vale para qualquer conversa nova (Claude ou outra IA) que trabalhe no app. Última atualização: 01/01/2027.
 
 ## 1. O que é o app
 - Jornada **"40 dias de jornada a dois"** (subtítulo "Comece por você."), para casais: **mentoria cristã com princípios bíblicos**. Não é psicologia, terapia nem terapia de casal.
@@ -130,6 +130,14 @@ Nome da chave não muda sem o Marco decidir (ex.: chave 3 é Entrega, não "Parc
   - Oração antes dos anjos: "Senhor, entra na nossa casa" → "Orar" → uma frase por pilar, e a cada frase desce um anjo. Nada explicado e sem opção "Agora não". Texto próprio para quem faz só e para quem está em momento difícil.
   - Som de chuva e das vozes com botão de desligar. No Dia 40 não há mais o tijolo em branco do Dia 39.
   - Falta: foto do casal orando (a de agora é provisória) e, se ele quiser, vozes de pessoas reais.
+- **Dia 40, a preparação e o filme da oração (01/01/2027, ok do Marco: "Pode publicar").** Vale sobre as linhas acima.
+  - Abertura (cerca de 25 s, toque adianta, "Pular"): "Dia 40." → "Lembra do primeiro dia?" → o caminho do Dia 1 ("Tudo começou com um passo.") → a casa em obra → a base CRISTO → o muro subindo → "Falta uma pedra." e "E falta o portão."
+  - Vozes em fala de gente, por computador (escolha dele; não haverá gravação). Depois da escolha vem direto o Mentor, sem repetir a frase, e a tela de leitura fica em silêncio. No portão, as vozes seguem até fechar, sem legenda. O portão fecha com um toque ou arrasto curto em qualquer ponto da cena.
+  - O cartão nunca cobre as pedras gravadas: a foto sobe o que for preciso.
+  - Oração: só a Palavra, o Mentor não fala ("uma oração ouvida, e ponto"). Sl 127.1 → filme em corte alternado: o casal de joelhos diz a frase, a sentinela desce e finca a espada, e a palavra do pilar acende no muro → Sl 34.7. É pedido a Deus; nunca sugerir que orar garante.
+  - Espada sempre com a ponta para baixo, nunca erguida; sem asas, raio nem explosão. O inimigo nunca é o cônjuge.
+  - Final: a festa e "Faça valer a pena". As sentinelas não voltam depois. No momento difícil, termina na casa guardada, sem festa.
+  - Código em prototipo/previa-pilar8-novo/ (dias.js, montar.py, p8n.css) e codigo-fotos/espada.py. Imagem nova no Dia 40 precisa entrar na lista 40 da CARGA, em previa-pilar8-app/pagina.py; fora dela, aparece vazia no app.
 - Alertas: Ef 4.29 é do Pilar 4 · toque no P5 = carinho do dia a dia (sexualidade = P6) · Emaús (Lc 24) guardado para o Pilar 8.
 
 ## 8. Já recusado (não propor de novo)
